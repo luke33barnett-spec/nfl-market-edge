@@ -23358,6 +23358,10 @@
       {
         "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-11-29T19:13:12.582Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -23564,6 +23568,10 @@
       {
         "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-11-29T19:13:12.582Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -23766,6 +23774,10 @@
       {
         "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 1.5
+      },
+      {
+        "capturedAt": "2026-11-29T19:13:12.582Z",
+        "homeSpread": 1
       }
     ]
   },
@@ -23972,6 +23984,10 @@
       {
         "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-11-29T19:13:12.582Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -24174,6 +24190,10 @@
       {
         "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-11-29T19:13:12.582Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -24290,6 +24310,22 @@
         "price": -110,
         "updatedAt": "2026-11-27T19:55:25Z",
         "capturedAt": "2026-11-27T19:56:30.617Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Kansas City Chiefs",
+        "spread": -1.5,
+        "price": -112,
+        "updatedAt": "2026-11-29T19:11:40Z",
+        "capturedAt": "2026-11-29T19:13:12.582Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Los Angeles Rams",
+        "spread": 1.5,
+        "price": -108,
+        "updatedAt": "2026-11-29T19:11:40Z",
+        "capturedAt": "2026-11-29T19:13:12.582Z"
       }
     ],
     "observations": [
@@ -24315,6 +24351,10 @@
       },
       {
         "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 1.5
+      },
+      {
+        "capturedAt": "2026-11-29T19:13:12.582Z",
         "homeSpread": 1.5
       }
     ]
