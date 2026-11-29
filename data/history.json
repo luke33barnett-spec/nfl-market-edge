@@ -22118,6 +22118,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -22319,6 +22323,10 @@
       },
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": -6.5
       }
     ]
@@ -22522,6 +22530,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": -9.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": -9.5
       }
     ]
   },
@@ -22724,6 +22736,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 5
       }
     ]
   },
@@ -22925,6 +22941,10 @@
       },
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": -14
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": -14
       }
     ]
@@ -23128,6 +23148,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 5.5
       }
     ]
   },
@@ -23329,6 +23353,10 @@
       },
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 3
       }
     ]
@@ -23532,6 +23560,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -23729,6 +23761,10 @@
       },
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": 1.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 1.5
       }
     ]
@@ -23932,6 +23968,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -24130,6 +24170,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -24268,6 +24312,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": 1.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 1.5
       }
     ]
   },
@@ -24368,11 +24416,31 @@
         "price": -110,
         "updatedAt": "2026-11-28T18:54:35Z",
         "capturedAt": "2026-11-28T18:55:09.709Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Atlanta Falcons",
+        "spread": 4,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Detroit Lions",
+        "spread": -4,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
       }
     ],
     "observations": [
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 3.5
       }
     ]
@@ -24496,6 +24564,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -24617,6 +24689,10 @@
     "observations": [
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": 5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": 5
       }
     ]
@@ -24740,6 +24816,10 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 5.5
       }
     ]
   },
@@ -24861,6 +24941,10 @@
     "observations": [
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
+        "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
         "homeSpread": -5.5
       }
     ]
@@ -24984,6 +25068,376 @@
       {
         "capturedAt": "2026-11-28T18:55:09.709Z",
         "homeSpread": 4.5
+      },
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 4.5
+      }
+    ]
+  },
+  "f4897f48a5351881280f7598bd826408": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Arizona Cardinals",
+        "spread": 3,
+        "price": -104,
+        "updatedAt": "2026-11-29T03:42:53Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Philadelphia Eagles",
+        "spread": -3,
+        "price": -115,
+        "updatedAt": "2026-11-29T03:42:53Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Arizona Cardinals",
+        "spread": 3.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:18Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Philadelphia Eagles",
+        "spread": -3.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:18Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Arizona Cardinals",
+        "spread": 3.5,
+        "price": -115,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Philadelphia Eagles",
+        "spread": -3.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Arizona Cardinals",
+        "spread": 4,
+        "price": -115,
+        "updatedAt": "2026-11-29T03:42:51Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Philadelphia Eagles",
+        "spread": -4,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:42:51Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Arizona Cardinals",
+        "spread": 4,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:44Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Philadelphia Eagles",
+        "spread": -4,
+        "price": 100,
+        "updatedAt": "2026-11-29T03:43:44Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Arizona Cardinals",
+        "spread": 3.5,
+        "price": -117,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Philadelphia Eagles",
+        "spread": -3.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Arizona Cardinals",
+        "spread": 3,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Philadelphia Eagles",
+        "spread": -3,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 3.5
+      }
+    ]
+  },
+  "4116dbff75ab7957b69c2152f204b74d": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Buffalo Bills",
+        "spread": -12.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:53Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "New England Patriots",
+        "spread": 12.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:53Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Buffalo Bills",
+        "spread": -13.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:43:46Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "New England Patriots",
+        "spread": 13.5,
+        "price": -115,
+        "updatedAt": "2026-11-29T03:43:46Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Buffalo Bills",
+        "spread": -13.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:51Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "New England Patriots",
+        "spread": 13.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:51Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Buffalo Bills",
+        "spread": -13.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:18Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "New England Patriots",
+        "spread": 13.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:18Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Buffalo Bills",
+        "spread": -13.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:43:44Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "New England Patriots",
+        "spread": 13.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:43:44Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Buffalo Bills",
+        "spread": -12.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "New England Patriots",
+        "spread": 12.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Buffalo Bills",
+        "spread": -13.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "New England Patriots",
+        "spread": 13.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": 13.5
+      }
+    ]
+  },
+  "c186c605febd6370b292469c9151cfb3": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Carolina Panthers",
+        "spread": 5.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:53Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Minnesota Vikings",
+        "spread": -5.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:53Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Carolina Panthers",
+        "spread": 5.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:18Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Minnesota Vikings",
+        "spread": -5.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:18Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Carolina Panthers",
+        "spread": 4.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Minnesota Vikings",
+        "spread": -4.5,
+        "price": -115,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Carolina Panthers",
+        "spread": 4.5,
+        "price": -105,
+        "updatedAt": "2026-11-29T03:42:52Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Minnesota Vikings",
+        "spread": -4.5,
+        "price": -115,
+        "updatedAt": "2026-11-29T03:42:52Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Carolina Panthers",
+        "spread": 4.5,
+        "price": 100,
+        "updatedAt": "2026-11-29T03:43:44Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Minnesota Vikings",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:44Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Carolina Panthers",
+        "spread": 5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Minnesota Vikings",
+        "spread": -5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:43:45Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Carolina Panthers",
+        "spread": 5.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Minnesota Vikings",
+        "spread": -5.5,
+        "price": -110,
+        "updatedAt": "2026-11-29T03:42:39Z",
+        "capturedAt": "2026-11-29T03:44:09.756Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-11-29T03:44:09.756Z",
+        "homeSpread": -5
       }
     ]
   }
