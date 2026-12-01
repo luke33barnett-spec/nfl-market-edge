@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "capturedAt": "2026-11-30T04:13:06.978Z",
-  "creditsRemaining": 441,
+  "capturedAt": "2026-12-01T00:03:03.570Z",
+  "creditsRemaining": 499,
   "games": [
     {
       "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
@@ -10,133 +10,133 @@
       "awayTeam": "Carolina Panthers",
       "kickoff": "2026-12-01T01:15:00Z",
       "mode": "live",
-      "capturedAt": "2026-11-30T04:13:06.978Z",
+      "capturedAt": "2026-12-01T00:03:03.570Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Carolina Panthers",
           "spread": 3.5,
-          "price": -118,
-          "updatedAt": "2026-11-30T04:10:53Z"
+          "price": -121,
+          "updatedAt": "2026-12-01T00:02:59Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Tampa Bay Buccaneers",
           "spread": -3.5,
-          "price": -101,
-          "updatedAt": "2026-11-30T04:10:53Z"
+          "price": 101,
+          "updatedAt": "2026-12-01T00:02:59Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Carolina Panthers",
           "spread": 3.5,
-          "price": -110,
-          "updatedAt": "2026-11-30T04:12:04Z"
+          "price": -120,
+          "updatedAt": "2026-12-01T00:02:20Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Tampa Bay Buccaneers",
           "spread": -3.5,
-          "price": -110,
-          "updatedAt": "2026-11-30T04:12:04Z"
+          "price": 100,
+          "updatedAt": "2026-12-01T00:02:20Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Carolina Panthers",
-          "spread": 3,
-          "price": 100,
-          "updatedAt": "2026-11-30T04:12:41Z"
+          "spread": 3.5,
+          "price": -120,
+          "updatedAt": "2026-12-01T00:02:51Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Tampa Bay Buccaneers",
-          "spread": -3,
-          "price": -120,
-          "updatedAt": "2026-11-30T04:12:41Z"
+          "spread": -3.5,
+          "price": 100,
+          "updatedAt": "2026-12-01T00:02:51Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Carolina Panthers",
-          "spread": 3,
+          "spread": 3.5,
+          "price": -118,
+          "updatedAt": "2026-12-01T00:02:21Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Tampa Bay Buccaneers",
+          "spread": -3.5,
           "price": -104,
-          "updatedAt": "2026-11-30T04:12:05Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Tampa Bay Buccaneers",
-          "spread": -3,
-          "price": -118,
-          "updatedAt": "2026-11-30T04:12:05Z"
+          "updatedAt": "2026-12-01T00:02:21Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Carolina Panthers",
-          "spread": 3,
-          "price": 110,
-          "updatedAt": "2026-11-30T04:12:41Z"
+          "spread": 3.5,
+          "price": -110,
+          "updatedAt": "2026-12-01T00:02:06Z"
         },
         {
           "bookmaker": "LowVig.ag",
-          "team": "Tampa Bay Buccaneers",
-          "spread": -3,
-          "price": -121,
-          "updatedAt": "2026-11-30T04:12:41Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Carolina Panthers",
-          "spread": 3,
-          "price": 105,
-          "updatedAt": "2026-11-30T04:12:05Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Tampa Bay Buccaneers",
-          "spread": -3,
-          "price": -125,
-          "updatedAt": "2026-11-30T04:12:05Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Carolina Panthers",
-          "spread": 3.5,
-          "price": -118,
-          "updatedAt": "2026-11-30T04:12:40Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Tampa Bay Buccaneers",
-          "spread": -3.5,
-          "price": -102,
-          "updatedAt": "2026-11-30T04:12:40Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Carolina Panthers",
-          "spread": 3.5,
-          "price": -112,
-          "updatedAt": "2026-11-30T04:12:06Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Tampa Bay Buccaneers",
-          "spread": -3.5,
-          "price": -108,
-          "updatedAt": "2026-11-30T04:12:06Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "Carolina Panthers",
-          "spread": 3.5,
-          "price": -120,
-          "updatedAt": "2026-11-30T04:10:55Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": -3.5,
           "price": 100,
-          "updatedAt": "2026-11-30T04:10:55Z"
+          "updatedAt": "2026-12-01T00:02:06Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Carolina Panthers",
+          "spread": 3.5,
+          "price": -115,
+          "updatedAt": "2026-12-01T00:02:31Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Tampa Bay Buccaneers",
+          "spread": -3.5,
+          "price": -105,
+          "updatedAt": "2026-12-01T00:02:31Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Carolina Panthers",
+          "spread": 3.5,
+          "price": -110,
+          "updatedAt": "2026-12-01T00:02:40Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Tampa Bay Buccaneers",
+          "spread": -3.5,
+          "price": 100,
+          "updatedAt": "2026-12-01T00:02:40Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Carolina Panthers",
+          "spread": 3.5,
+          "price": -115,
+          "updatedAt": "2026-12-01T00:02:10Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Tampa Bay Buccaneers",
+          "spread": -3.5,
+          "price": -105,
+          "updatedAt": "2026-12-01T00:02:10Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Carolina Panthers",
+          "spread": 3.5,
+          "price": -115,
+          "updatedAt": "2026-12-01T00:02:58Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Tampa Bay Buccaneers",
+          "spread": -3.5,
+          "price": -105,
+          "updatedAt": "2026-12-01T00:02:58Z"
         }
       ],
       "firstQuotes": [
@@ -285,7 +285,7 @@
           "capturedAt": "2026-11-23T22:37:32.567Z"
         }
       ],
-      "predictedHomeMargin": 1.9204787651991944,
+      "predictedHomeMargin": 1.9125633684298369,
       "residuals": [
         -8.011576614691666,
         0.8047451736334672,
@@ -1164,6 +1164,10 @@
         {
           "capturedAt": "2026-11-30T04:13:06.978Z",
           "homeSpread": -3.5
+        },
+        {
+          "capturedAt": "2026-12-01T00:03:03.570Z",
+          "homeSpread": -3.5
         }
       ],
       "split": {
@@ -1171,10 +1175,10 @@
         "team": "Tampa Bay Buccaneers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-11-30T03:05:48.859Z",
-        "observedAt": "2026-11-30T04:13:06.978Z",
-        "ticketsPct": 38.06,
-        "moneyPct": 40.85,
+        "capturedAt": "2026-11-30T23:05:46.780Z",
+        "observedAt": "2026-12-01T00:03:03.570Z",
+        "ticketsPct": 35.89,
+        "moneyPct": 42.39,
         "market": "spreads",
         "sourceEventId": "sr:match:71516082"
       }
@@ -1195,10 +1199,10 @@
   "sbdStatus": {
     "enabled": true,
     "status": "ok",
-    "matched": 10,
-    "unmatched": 2,
-    "invalid": 3,
-    "observedAt": "2026-11-30T04:13:06.978Z"
+    "matched": 14,
+    "unmatched": 1,
+    "invalid": 0,
+    "observedAt": "2026-12-01T00:03:03.570Z"
   },
   "notice": "Odds collected from The Odds API. Sharp action is inferred, not identified. Public splits are optional and specific to their source; SBD figures are aggregate percentages. Model probabilities are experimental."
 }

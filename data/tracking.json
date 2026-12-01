@@ -276,8 +276,8 @@
     "coverProbability": 0.6887254901960784,
     "capturedAt": "2026-11-24T06:56:52.530Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "win",
+    "profit": 0.970873786407767
   },
   {
     "eventId": "eaa993c3d62d6b5aeb6142cdd7862fd5",
@@ -290,8 +290,8 @@
     "coverProbability": 0.5563725490196079,
     "capturedAt": "2026-11-24T06:56:52.530Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "loss",
+    "profit": -1
   },
   {
     "eventId": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
@@ -304,8 +304,8 @@
     "coverProbability": 0.5269607843137255,
     "capturedAt": "2026-11-25T20:28:06.581Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "loss",
+    "profit": -1
   },
   {
     "eventId": "6a05021bdb6bab24b9bb381ffff10f0c",
@@ -318,8 +318,8 @@
     "coverProbability": 0.5281862745098039,
     "capturedAt": "2026-11-25T20:28:06.581Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "loss",
+    "profit": -1
   },
   {
     "eventId": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -332,8 +332,8 @@
     "coverProbability": 0.6029411764705882,
     "capturedAt": "2026-11-26T20:09:53.096Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "loss",
+    "profit": -1
   },
   {
     "eventId": "f36f518585aec40e8cb40e071c0844aa",

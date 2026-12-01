@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-11-30T04:13:06.241Z",
-  "trainingGames": 3328,
+  "trainedAt": "2026-12-01T00:03:02.972Z",
+  "trainingGames": 3329,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5385230885200515
+      "value": 0.5370579507986474
     },
     {
       "name": "Elo difference",
-      "value": 4.835236709298578
+      "value": 4.833239413132008
     },
     {
       "name": "recent margin difference",
-      "value": 1.1041332695769865
+      "value": 1.1029251463539738
     },
     {
       "name": "offense difference",
-      "value": 1.1707009120420075
+      "value": 1.1753383387989795
     },
     {
       "name": "defense difference",
-      "value": -0.06656764246576317
+      "value": -0.0724131924458184
     },
     {
       "name": "rest advantage",
-      "value": 1.1761734605815308
+      "value": 1.1544656008597014
     }
   ],
   "source": "nflverse regular-season game results",
@@ -331,8 +331,8 @@
       "coverProbability": 0.6887254901960784,
       "capturedAt": "2026-11-24T06:56:52.530Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "win",
+      "profit": 0.970873786407767
     },
     {
       "eventId": "eaa993c3d62d6b5aeb6142cdd7862fd5",
@@ -345,8 +345,8 @@
       "coverProbability": 0.5563725490196079,
       "capturedAt": "2026-11-24T06:56:52.530Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "loss",
+      "profit": -1
     },
     {
       "eventId": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
@@ -359,8 +359,8 @@
       "coverProbability": 0.5269607843137255,
       "capturedAt": "2026-11-25T20:28:06.581Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "loss",
+      "profit": -1
     },
     {
       "eventId": "6a05021bdb6bab24b9bb381ffff10f0c",
@@ -373,8 +373,8 @@
       "coverProbability": 0.5281862745098039,
       "capturedAt": "2026-11-25T20:28:06.581Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "loss",
+      "profit": -1
     },
     {
       "eventId": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -387,8 +387,8 @@
       "coverProbability": 0.6029411764705882,
       "capturedAt": "2026-11-26T20:09:53.096Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "loss",
+      "profit": -1
     },
     {
       "eventId": "f36f518585aec40e8cb40e071c0844aa",
