@@ -24388,6 +24388,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 2
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -24553,6 +24557,10 @@
       },
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
+        "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 5.5
       }
     ]
@@ -24720,6 +24728,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": -3.5
       }
     ]
   },
@@ -24882,6 +24894,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -25048,6 +25064,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -25214,6 +25234,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": -7
       }
     ]
   },
@@ -25380,6 +25404,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 5
       }
     ]
   },
@@ -25541,6 +25569,10 @@
       },
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
+        "homeSpread": 4.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 4.5
       }
     ]
@@ -25704,6 +25736,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 10
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 9.5
       }
     ]
   },
@@ -25866,6 +25902,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -26024,6 +26064,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": -15
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": -16.5
       }
     ]
   },
@@ -26182,6 +26226,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 6
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -26314,6 +26362,22 @@
         "price": -117,
         "updatedAt": "2026-12-01T00:02:10Z",
         "capturedAt": "2026-12-01T00:03:03.570Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Houston Texans",
+        "spread": -2.5,
+        "price": -110,
+        "updatedAt": "2026-12-02T08:57:28Z",
+        "capturedAt": "2026-12-02T08:59:22.780Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Pittsburgh Steelers",
+        "spread": 2.5,
+        "price": -110,
+        "updatedAt": "2026-12-02T08:57:28Z",
+        "capturedAt": "2026-12-02T08:59:22.780Z"
       }
     ],
     "observations": [
@@ -26324,6 +26388,10 @@
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -26456,6 +26524,22 @@
         "price": -115,
         "updatedAt": "2026-12-01T00:02:10Z",
         "capturedAt": "2026-12-01T00:03:03.570Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Dallas Cowboys",
+        "spread": 6.5,
+        "price": -105,
+        "updatedAt": "2026-12-02T08:57:28Z",
+        "capturedAt": "2026-12-02T08:59:22.780Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Seattle Seahawks",
+        "spread": -6.5,
+        "price": -115,
+        "updatedAt": "2026-12-02T08:57:28Z",
+        "capturedAt": "2026-12-02T08:59:22.780Z"
       }
     ],
     "observations": [
@@ -26465,6 +26549,10 @@
       },
       {
         "capturedAt": "2026-12-01T00:03:03.570Z",
+        "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": -6.5
       }
     ]

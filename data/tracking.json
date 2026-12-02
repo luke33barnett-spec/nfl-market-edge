@@ -348,5 +348,33 @@
     "modelVersion": "ridge-v1",
     "status": "push",
     "profit": 0
+  },
+  {
+    "eventId": "4116dbff75ab7957b69c2152f204b74d",
+    "homeTeam": "New England Patriots",
+    "awayTeam": "Buffalo Bills",
+    "kickoff": "2026-12-06T21:25:00Z",
+    "team": "New England Patriots",
+    "spread": 9.5,
+    "price": -103,
+    "coverProbability": 0.6752450980392157,
+    "capturedAt": "2026-12-02T08:59:22.780Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
+  },
+  {
+    "eventId": "b447fab53534af892f98a74eae26c1c6",
+    "homeTeam": "Cleveland Browns",
+    "awayTeam": "Cincinnati Bengals",
+    "kickoff": "2026-12-06T18:00:00Z",
+    "team": "Cleveland Browns",
+    "spread": 6.5,
+    "price": -105,
+    "coverProbability": 0.5821078431372549,
+    "capturedAt": "2026-12-02T08:59:22.780Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
   }
 ]
