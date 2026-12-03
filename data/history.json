@@ -24392,6 +24392,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 1.5
       }
     ]
   },
@@ -24562,6 +24566,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 5
       }
     ]
   },
@@ -24732,6 +24740,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -24897,6 +24909,10 @@
       },
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
         "homeSpread": 6.5
       }
     ]
@@ -25068,6 +25084,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 6
       }
     ]
   },
@@ -25238,6 +25258,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -25408,6 +25432,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -25573,6 +25601,10 @@
       },
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 4.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
         "homeSpread": 4.5
       }
     ]
@@ -25740,6 +25772,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 9.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 9.5
       }
     ]
   },
@@ -25906,6 +25942,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": -7
       }
     ]
   },
@@ -26067,6 +26107,10 @@
       },
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": -16.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
         "homeSpread": -16.5
       }
     ]
@@ -26230,6 +26274,10 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 6
       }
     ]
   },
@@ -26391,6 +26439,10 @@
       },
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
         "homeSpread": 2.5
       }
     ]
@@ -26554,6 +26606,116 @@
       {
         "capturedAt": "2026-12-02T08:59:22.780Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": -6.5
+      }
+    ]
+  },
+  "01548e41e7ba5318bb25c9bc2a32f73d": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Minnesota Vikings",
+        "spread": -6.5,
+        "price": -106,
+        "updatedAt": "2026-12-03T13:19:43Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "New England Patriots",
+        "spread": 6.5,
+        "price": -113,
+        "updatedAt": "2026-12-03T13:19:43Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Minnesota Vikings",
+        "spread": -5,
+        "price": -110,
+        "updatedAt": "2026-12-03T13:20:14Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "New England Patriots",
+        "spread": 5,
+        "price": -110,
+        "updatedAt": "2026-12-03T13:20:14Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Minnesota Vikings",
+        "spread": -6.5,
+        "price": -110,
+        "updatedAt": "2026-12-03T13:20:31Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "New England Patriots",
+        "spread": 6.5,
+        "price": -110,
+        "updatedAt": "2026-12-03T13:20:31Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Minnesota Vikings",
+        "spread": -5,
+        "price": -115,
+        "updatedAt": "2026-12-03T13:20:13Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "New England Patriots",
+        "spread": 5,
+        "price": -105,
+        "updatedAt": "2026-12-03T13:20:13Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Minnesota Vikings",
+        "spread": -5,
+        "price": -110,
+        "updatedAt": "2026-12-03T13:20:40Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "New England Patriots",
+        "spread": 5,
+        "price": 100,
+        "updatedAt": "2026-12-03T13:20:40Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Minnesota Vikings",
+        "spread": -6.5,
+        "price": -108,
+        "updatedAt": "2026-12-03T13:20:14Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "New England Patriots",
+        "spread": 6.5,
+        "price": -113,
+        "updatedAt": "2026-12-03T13:20:14Z",
+        "capturedAt": "2026-12-03T13:20:41.847Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-03T13:20:41.847Z",
+        "homeSpread": 6.5
       }
     ]
   }
