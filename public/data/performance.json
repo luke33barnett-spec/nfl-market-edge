@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-03T13:20:41.239Z",
-  "trainingGames": 3330,
+  "trainedAt": "2026-12-04T11:31:32.890Z",
+  "trainingGames": 3331,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5335126020547373
+      "value": 0.5312805094895188
     },
     {
       "name": "Elo difference",
-      "value": 4.8375648361261465
+      "value": 4.837186622783551
     },
     {
       "name": "recent margin difference",
-      "value": 1.09932768341041
+      "value": 1.0992610928436934
     },
     {
       "name": "offense difference",
-      "value": 1.1780437243011637
+      "value": 1.1769082158687867
     },
     {
       "name": "defense difference",
-      "value": -0.07871604089149455
+      "value": -0.07764712302579721
     },
     {
       "name": "rest advantage",
-      "value": 1.154028559714065
+      "value": 1.1506106155448392
     }
   ],
   "source": "nflverse regular-season game results",
@@ -428,6 +428,20 @@
       "price": -105,
       "coverProbability": 0.5821078431372549,
       "capturedAt": "2026-12-02T08:59:22.780Z",
+      "modelVersion": "ridge-v1",
+      "status": "pending",
+      "profit": null
+    },
+    {
+      "eventId": "f8a92363386bd337975650879086cca6",
+      "homeTeam": "Tampa Bay Buccaneers",
+      "awayTeam": "Los Angeles Chargers",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "team": "Los Angeles Chargers",
+      "spread": 6,
+      "price": -103,
+      "coverProbability": 0.553921568627451,
+      "capturedAt": "2026-12-04T11:31:33.817Z",
       "modelVersion": "ridge-v1",
       "status": "pending",
       "profit": null

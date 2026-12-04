@@ -376,5 +376,19 @@
     "modelVersion": "ridge-v1",
     "status": "pending",
     "profit": null
+  },
+  {
+    "eventId": "f8a92363386bd337975650879086cca6",
+    "homeTeam": "Tampa Bay Buccaneers",
+    "awayTeam": "Los Angeles Chargers",
+    "kickoff": "2026-12-06T18:00:00Z",
+    "team": "Los Angeles Chargers",
+    "spread": 6,
+    "price": -103,
+    "coverProbability": 0.553921568627451,
+    "capturedAt": "2026-12-04T11:31:33.817Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
   }
 ]
