@@ -18778,5 +18778,77 @@
     "moneyPct": 44.25,
     "market": "spreads",
     "sourceEventId": "sr:match:71516112"
+  },
+  {
+    "eventId": "f4897f48a5351881280f7598bd826408",
+    "team": "Arizona Cardinals",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-06T19:05:45.584Z",
+    "observedAt": "2026-12-06T19:15:57.165Z",
+    "ticketsPct": 26.5,
+    "moneyPct": 21.56,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516100"
+  },
+  {
+    "eventId": "9a55467e1cd6310ae2af20d8154612e1",
+    "team": "Denver Broncos",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-06T19:05:44.075Z",
+    "observedAt": "2026-12-06T19:15:57.165Z",
+    "ticketsPct": 59.92,
+    "moneyPct": 68.38,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516102"
+  },
+  {
+    "eventId": "c186c605febd6370b292469c9151cfb3",
+    "team": "Minnesota Vikings",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-06T18:05:47.967Z",
+    "observedAt": "2026-12-06T19:15:57.165Z",
+    "ticketsPct": 48.79,
+    "moneyPct": 47.6,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516104"
+  },
+  {
+    "eventId": "4116dbff75ab7957b69c2152f204b74d",
+    "team": "New England Patriots",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-06T19:05:49.100Z",
+    "observedAt": "2026-12-06T19:15:57.165Z",
+    "ticketsPct": 25.53,
+    "moneyPct": 21.69,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516106"
+  },
+  {
+    "eventId": "26bf8e165d2d273ed0772a355f07ab16",
+    "team": "Pittsburgh Steelers",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-06T19:05:44.714Z",
+    "observedAt": "2026-12-06T19:15:57.165Z",
+    "ticketsPct": 46.04,
+    "moneyPct": 51.8,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516108"
+  },
+  {
+    "eventId": "0db4646c964ecdff19957373fe707546",
+    "team": "Seattle Seahawks",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-06T19:05:46.719Z",
+    "observedAt": "2026-12-06T19:15:57.165Z",
+    "ticketsPct": 35.05,
+    "moneyPct": 39.39,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516110"
   }
 ]

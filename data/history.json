@@ -25718,6 +25718,10 @@
       {
         "capturedAt": "2026-12-06T03:55:21.373Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-06T19:15:57.165Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -25904,6 +25908,10 @@
       {
         "capturedAt": "2026-12-06T03:55:21.373Z",
         "homeSpread": 9
+      },
+      {
+        "capturedAt": "2026-12-06T19:15:57.165Z",
+        "homeSpread": 8.5
       }
     ]
   },
@@ -26090,6 +26098,10 @@
       {
         "capturedAt": "2026-12-06T03:55:21.373Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-06T19:15:57.165Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -26271,6 +26283,10 @@
       },
       {
         "capturedAt": "2026-12-06T03:55:21.373Z",
+        "homeSpread": -17
+      },
+      {
+        "capturedAt": "2026-12-06T19:15:57.165Z",
         "homeSpread": -17
       }
     ]
@@ -26636,6 +26652,10 @@
       {
         "capturedAt": "2026-12-06T03:55:21.373Z",
         "homeSpread": 2
+      },
+      {
+        "capturedAt": "2026-12-06T19:15:57.165Z",
+        "homeSpread": 2
       }
     ]
   },
@@ -26817,6 +26837,10 @@
       },
       {
         "capturedAt": "2026-12-06T03:55:21.373Z",
+        "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-06T19:15:57.165Z",
         "homeSpread": -7
       }
     ]
