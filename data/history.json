@@ -26982,6 +26982,22 @@
         "price": -105,
         "updatedAt": "2026-12-07T04:13:52Z",
         "capturedAt": "2026-12-07T04:15:28.201Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Minnesota Vikings",
+        "spread": -5,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:21:36Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "New England Patriots",
+        "spread": 5,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:21:36Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
       }
     ],
     "observations": [
@@ -27012,6 +27028,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": 5
       }
     ]
   },
@@ -27162,6 +27182,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -4
       }
     ]
   },
@@ -27327,6 +27351,10 @@
       },
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
         "homeSpread": -2.5
       }
     ]
@@ -27494,6 +27522,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -27660,6 +27692,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": 17
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": 17
       }
     ]
   },
@@ -27792,6 +27828,22 @@
         "price": -112,
         "updatedAt": "2026-12-08T00:28:13Z",
         "capturedAt": "2026-12-08T00:30:13.529Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Cincinnati Bengals",
+        "spread": 3,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:21:36Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Kansas City Chiefs",
+        "spread": -3,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:21:36Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
       }
     ],
     "observations": [
@@ -27809,6 +27861,10 @@
       },
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
         "homeSpread": 2.5
       }
     ]
@@ -27976,6 +28032,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -28126,6 +28186,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -8.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -8
       }
     ]
   },
@@ -28287,6 +28351,10 @@
       },
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
         "homeSpread": 2.5
       }
     ]
@@ -28454,6 +28522,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -28616,6 +28688,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -28732,6 +28808,38 @@
         "price": -105,
         "updatedAt": "2026-12-07T04:15:05Z",
         "capturedAt": "2026-12-07T04:15:28.201Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "New York Giants",
+        "spread": 7,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:21:36Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Seattle Seahawks",
+        "spread": -7,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:21:36Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "New York Giants",
+        "spread": 7,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:20:58Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Seattle Seahawks",
+        "spread": -7,
+        "price": -110,
+        "updatedAt": "2026-12-08T22:20:58Z",
+        "capturedAt": "2026-12-08T22:22:43.607Z"
       }
     ],
     "observations": [
@@ -28746,6 +28854,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -7
       }
     ]
   },
@@ -28908,6 +29020,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -29066,6 +29182,10 @@
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -29219,6 +29339,10 @@
     "observations": [
       {
         "capturedAt": "2026-12-08T00:30:13.529Z",
+        "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-08T22:22:43.607Z",
         "homeSpread": -6.5
       }
     ]
