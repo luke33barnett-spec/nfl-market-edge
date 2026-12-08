@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-07T04:15:27.266Z",
-  "trainingGames": 3342,
+  "trainedAt": "2026-12-08T00:30:12.601Z",
+  "trainingGames": 3343,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5472750064677637
+      "value": 0.5473606438912177
     },
     {
       "name": "Elo difference",
-      "value": 4.854764315681821
+      "value": 4.854897788918353
     },
     {
       "name": "recent margin difference",
-      "value": 1.0900197081819851
+      "value": 1.0899707099934164
     },
     {
       "name": "offense difference",
-      "value": 1.1697122985141248
+      "value": 1.1695592015316867
     },
     {
       "name": "defense difference",
-      "value": -0.07969259033288147
+      "value": -0.07958849153912599
     },
     {
       "name": "rest advantage",
-      "value": 1.1794034215525566
+      "value": 1.179740043276616
     }
   ],
   "source": "nflverse regular-season game results",
@@ -415,8 +415,8 @@
       "coverProbability": 0.6752450980392157,
       "capturedAt": "2026-12-02T08:59:22.780Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "win",
+      "profit": 0.970873786407767
     },
     {
       "eventId": "b447fab53534af892f98a74eae26c1c6",
@@ -429,8 +429,8 @@
       "coverProbability": 0.5821078431372549,
       "capturedAt": "2026-12-02T08:59:22.780Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "win",
+      "profit": 0.9523809523809523
     },
     {
       "eventId": "f8a92363386bd337975650879086cca6",
@@ -443,8 +443,8 @@
       "coverProbability": 0.553921568627451,
       "capturedAt": "2026-12-04T11:31:33.817Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "loss",
+      "profit": -1
     }
   ]
 }

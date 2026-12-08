@@ -360,8 +360,8 @@
     "coverProbability": 0.6752450980392157,
     "capturedAt": "2026-12-02T08:59:22.780Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "win",
+    "profit": 0.970873786407767
   },
   {
     "eventId": "b447fab53534af892f98a74eae26c1c6",
@@ -374,8 +374,8 @@
     "coverProbability": 0.5821078431372549,
     "capturedAt": "2026-12-02T08:59:22.780Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "win",
+    "profit": 0.9523809523809523
   },
   {
     "eventId": "f8a92363386bd337975650879086cca6",
@@ -388,7 +388,7 @@
     "coverProbability": 0.553921568627451,
     "capturedAt": "2026-12-04T11:31:33.817Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "loss",
+    "profit": -1
   }
 ]
