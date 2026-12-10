@@ -27036,6 +27036,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": 4.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 4.5
       }
     ]
   },
@@ -27210,6 +27214,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -4
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -27383,6 +27391,10 @@
       },
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -2.5
       }
     ]
@@ -27558,6 +27570,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -27732,6 +27748,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": 17
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 16
       }
     ]
   },
@@ -27905,6 +27925,10 @@
       },
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": 2.5
       }
     ]
@@ -28080,6 +28104,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -28212,6 +28240,22 @@
         "price": -108,
         "updatedAt": "2026-12-07T04:13:52Z",
         "capturedAt": "2026-12-07T04:15:28.201Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Detroit Lions",
+        "spread": -9.5,
+        "price": -110,
+        "updatedAt": "2026-12-10T01:28:33Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Tennessee Titans",
+        "spread": 9.5,
+        "price": -110,
+        "updatedAt": "2026-12-10T01:28:33Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
       }
     ],
     "observations": [
@@ -28238,6 +28282,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -8
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -9.5
       }
     ]
   },
@@ -28408,6 +28456,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -28582,6 +28634,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -28752,6 +28808,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -28921,6 +28981,10 @@
       },
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
+        "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -7
       }
     ]
@@ -29092,6 +29156,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -29258,6 +29326,10 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -29420,6 +29492,116 @@
       {
         "capturedAt": "2026-12-09T07:39:53.301Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -6.5
+      }
+    ]
+  },
+  "790af233087803c297861901ffa271d7": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Los Angeles Chargers",
+        "spread": 13.5,
+        "price": -110,
+        "updatedAt": "2026-12-10T01:28:33Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "San Francisco 49ers",
+        "spread": -13.5,
+        "price": -110,
+        "updatedAt": "2026-12-10T01:28:33Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Los Angeles Chargers",
+        "spread": 13,
+        "price": -105,
+        "updatedAt": "2026-12-10T01:28:10Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "San Francisco 49ers",
+        "spread": -13,
+        "price": -115,
+        "updatedAt": "2026-12-10T01:28:10Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Los Angeles Chargers",
+        "spread": 13.5,
+        "price": 100,
+        "updatedAt": "2026-12-10T01:28:46Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "San Francisco 49ers",
+        "spread": -13.5,
+        "price": -120,
+        "updatedAt": "2026-12-10T01:28:46Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Los Angeles Chargers",
+        "spread": 13,
+        "price": 100,
+        "updatedAt": "2026-12-10T01:28:54Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "San Francisco 49ers",
+        "spread": -13,
+        "price": -110,
+        "updatedAt": "2026-12-10T01:28:54Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Los Angeles Chargers",
+        "spread": 13,
+        "price": -105,
+        "updatedAt": "2026-12-10T01:28:20Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "San Francisco 49ers",
+        "spread": -13,
+        "price": -115,
+        "updatedAt": "2026-12-10T01:28:20Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Los Angeles Chargers",
+        "spread": 13.5,
+        "price": -108,
+        "updatedAt": "2026-12-10T01:28:13Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "San Francisco 49ers",
+        "spread": -13.5,
+        "price": -114,
+        "updatedAt": "2026-12-10T01:28:13Z",
+        "capturedAt": "2026-12-10T01:29:10.161Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 13.5
       }
     ]
   }

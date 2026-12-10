@@ -390,5 +390,33 @@
     "modelVersion": "ridge-v1",
     "status": "loss",
     "profit": -1
+  },
+  {
+    "eventId": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "homeTeam": "New England Patriots",
+    "awayTeam": "Minnesota Vikings",
+    "kickoff": "2026-12-11T01:15:00Z",
+    "team": "New England Patriots",
+    "spread": 4.5,
+    "price": -104,
+    "coverProbability": 0.6887254901960784,
+    "capturedAt": "2026-12-10T01:29:10.161Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
+  },
+  {
+    "eventId": "2c6added7199a59f1e9dae8492c29da4",
+    "homeTeam": "Miami Dolphins",
+    "awayTeam": "Chicago Bears",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "team": "Miami Dolphins",
+    "spread": 16,
+    "price": -108,
+    "coverProbability": 0.696078431372549,
+    "capturedAt": "2026-12-10T01:29:10.161Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
   }
 ]
