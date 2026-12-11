@@ -27218,6 +27218,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -27395,6 +27399,10 @@
       },
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -2.5
       }
     ]
@@ -27574,6 +27582,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -27752,6 +27764,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": 16
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": 15.5
       }
     ]
   },
@@ -27929,6 +27945,10 @@
       },
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": 2.5
       }
     ]
@@ -28108,6 +28128,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -28286,6 +28310,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -9.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -9.5
       }
     ]
   },
@@ -28459,6 +28487,10 @@
       },
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": 3
       }
     ]
@@ -28638,6 +28670,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -28812,6 +28848,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -28986,6 +29026,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -8
       }
     ]
   },
@@ -29160,6 +29204,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -29330,6 +29378,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -29496,6 +29548,10 @@
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -29596,11 +29652,31 @@
         "price": -114,
         "updatedAt": "2026-12-10T01:28:13Z",
         "capturedAt": "2026-12-10T01:29:10.161Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Los Angeles Chargers",
+        "spread": 14,
+        "price": -110,
+        "updatedAt": "2026-12-11T04:22:30Z",
+        "capturedAt": "2026-12-11T04:23:09.121Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "San Francisco 49ers",
+        "spread": -14,
+        "price": -110,
+        "updatedAt": "2026-12-11T04:22:30Z",
+        "capturedAt": "2026-12-11T04:23:09.121Z"
       }
     ],
     "observations": [
       {
         "capturedAt": "2026-12-10T01:29:10.161Z",
+        "homeSpread": 13.5
+      },
+      {
+        "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": 13.5
       }
     ]
