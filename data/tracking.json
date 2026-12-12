@@ -402,8 +402,8 @@
     "coverProbability": 0.6887254901960784,
     "capturedAt": "2026-12-10T01:29:10.161Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "win",
+    "profit": 0.9615384615384616
   },
   {
     "eventId": "2c6added7199a59f1e9dae8492c29da4",

@@ -27222,6 +27222,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -27403,6 +27407,10 @@
       },
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
         "homeSpread": -2.5
       }
     ]
@@ -27586,6 +27594,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -27767,6 +27779,10 @@
       },
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": 15.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
         "homeSpread": 15.5
       }
     ]
@@ -27950,6 +27966,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -28131,6 +28151,10 @@
       },
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
         "homeSpread": 2.5
       }
     ]
@@ -28314,6 +28338,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -9.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -10
       }
     ]
   },
@@ -28491,6 +28519,10 @@
       },
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
         "homeSpread": 3
       }
     ]
@@ -28674,6 +28706,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -28851,6 +28887,10 @@
       },
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
         "homeSpread": -3
       }
     ]
@@ -29030,6 +29070,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -8
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -9
       }
     ]
   },
@@ -29208,6 +29252,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -29382,6 +29430,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -29552,6 +29604,10 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -29678,6 +29734,222 @@
       {
         "capturedAt": "2026-12-11T04:23:09.121Z",
         "homeSpread": 13.5
+      },
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": 13.5
+      }
+    ]
+  },
+  "171aba127aaad3dcbe32a02fc194eb32": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Philadelphia Eagles",
+        "spread": 7.5,
+        "price": -117,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Seattle Seahawks",
+        "spread": -7.5,
+        "price": -103,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Philadelphia Eagles",
+        "spread": 7.5,
+        "price": -115,
+        "updatedAt": "2026-12-12T04:09:49Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Seattle Seahawks",
+        "spread": -7.5,
+        "price": -105,
+        "updatedAt": "2026-12-12T04:09:49Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Philadelphia Eagles",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:10:07Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Seattle Seahawks",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:10:07Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Philadelphia Eagles",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:09:50Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Seattle Seahawks",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:09:50Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Philadelphia Eagles",
+        "spread": 7.5,
+        "price": -105,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Seattle Seahawks",
+        "spread": -7.5,
+        "price": -105,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Philadelphia Eagles",
+        "spread": 8,
+        "price": -113,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Seattle Seahawks",
+        "spread": -8,
+        "price": -108,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": 7.5
+      }
+    ]
+  },
+  "784568b1df055bf7eb8780c110d5e910": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Buffalo Bills",
+        "spread": -1.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Chicago Bears",
+        "spread": 1.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Buffalo Bills",
+        "spread": -1.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:10:07Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Chicago Bears",
+        "spread": 1.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:10:07Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:09:50Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Chicago Bears",
+        "spread": 2.5,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:09:50Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -105,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Chicago Bears",
+        "spread": 2.5,
+        "price": -105,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Buffalo Bills",
+        "spread": -2,
+        "price": -109,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Chicago Bears",
+        "spread": 2,
+        "price": -112,
+        "updatedAt": "2026-12-12T04:10:06Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Buffalo Bills",
+        "spread": -2,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:09:49Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Chicago Bears",
+        "spread": 2,
+        "price": -110,
+        "updatedAt": "2026-12-12T04:09:49Z",
+        "capturedAt": "2026-12-12T04:10:35.873Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-12T04:10:35.873Z",
+        "homeSpread": -2
       }
     ]
   }
