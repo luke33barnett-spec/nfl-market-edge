@@ -1,6 +1,6 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-12T04:10:35.271Z",
+  "trainedAt": "2026-12-13T02:50:50.462Z",
   "trainingGames": 3345,
   "evaluations": [
     {
@@ -470,6 +470,20 @@
       "price": -108,
       "coverProbability": 0.696078431372549,
       "capturedAt": "2026-12-10T01:29:10.161Z",
+      "modelVersion": "ridge-v1",
+      "status": "pending",
+      "profit": null
+    },
+    {
+      "eventId": "6174916c7e2df8d1b80a88cfbd259d44",
+      "homeTeam": "San Francisco 49ers",
+      "awayTeam": "Los Angeles Rams",
+      "kickoff": "2026-12-13T21:25:00Z",
+      "team": "Los Angeles Rams",
+      "spread": 5.5,
+      "price": -101,
+      "coverProbability": 0.5196078431372549,
+      "capturedAt": "2026-12-13T02:50:51.396Z",
       "modelVersion": "ridge-v1",
       "status": "pending",
       "profit": null
