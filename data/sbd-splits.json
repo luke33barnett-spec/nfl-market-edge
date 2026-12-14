@@ -20278,5 +20278,65 @@
     "moneyPct": 82.67,
     "market": "spreads",
     "sourceEventId": "sr:match:71516150"
+  },
+  {
+    "eventId": "690e2ee2ed5f0875f7cbaecdc51373f5",
+    "team": "Jacksonville Jaguars",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-14T01:05:46.581Z",
+    "observedAt": "2026-12-14T02:27:29.539Z",
+    "ticketsPct": 55.82,
+    "moneyPct": 61.53,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516140"
+  },
+  {
+    "eventId": "790af233087803c297861901ffa271d7",
+    "team": "Los Angeles Chargers",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-14T01:05:47.024Z",
+    "observedAt": "2026-12-14T02:27:29.539Z",
+    "ticketsPct": 14.02,
+    "moneyPct": 6.92,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516142"
+  },
+  {
+    "eventId": "171aba127aaad3dcbe32a02fc194eb32",
+    "team": "Philadelphia Eagles",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-14T01:05:45.882Z",
+    "observedAt": "2026-12-14T02:27:29.539Z",
+    "ticketsPct": 25.27,
+    "moneyPct": 11.07,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516144"
+  },
+  {
+    "eventId": "1cb23c83ae4af84cffcdae6b31d06e83",
+    "team": "New York Giants",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-14T01:05:45.265Z",
+    "observedAt": "2026-12-14T02:27:29.539Z",
+    "ticketsPct": 41.9,
+    "moneyPct": 27.22,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516154"
+  },
+  {
+    "eventId": "b34897a0368d570291d44e176c0c2331",
+    "team": "Minnesota Vikings",
+    "bookmaker": "Sports Betting Dime aggregate",
+    "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
+    "capturedAt": "2026-12-14T01:05:44.465Z",
+    "observedAt": "2026-12-14T02:27:29.539Z",
+    "ticketsPct": 28.71,
+    "moneyPct": 21.85,
+    "market": "spreads",
+    "sourceEventId": "sr:match:71516170"
   }
 ]
