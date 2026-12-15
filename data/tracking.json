@@ -416,8 +416,8 @@
     "coverProbability": 0.696078431372549,
     "capturedAt": "2026-12-10T01:29:10.161Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "win",
+    "profit": 0.9259259259259259
   },
   {
     "eventId": "6174916c7e2df8d1b80a88cfbd259d44",
@@ -429,6 +429,34 @@
     "price": -101,
     "coverProbability": 0.5196078431372549,
     "capturedAt": "2026-12-13T02:50:51.396Z",
+    "modelVersion": "ridge-v1",
+    "status": "loss",
+    "profit": -1
+  },
+  {
+    "eventId": "99719df35bc2efdcc72096f865ed8841",
+    "homeTeam": "Green Bay Packers",
+    "awayTeam": "Miami Dolphins",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "team": "Miami Dolphins",
+    "spread": 13.5,
+    "price": -104,
+    "coverProbability": 0.6053921568627451,
+    "capturedAt": "2026-12-15T08:38:16.340Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
+  },
+  {
+    "eventId": "790af233087803c297861901ffa271d7",
+    "homeTeam": "Los Angeles Chargers",
+    "awayTeam": "San Francisco 49ers",
+    "kickoff": "2026-12-18T01:15:00Z",
+    "team": "Los Angeles Chargers",
+    "spread": 11.5,
+    "price": -110,
+    "coverProbability": 0.5649509803921569,
+    "capturedAt": "2026-12-15T08:38:16.340Z",
     "modelVersion": "ridge-v1",
     "status": "pending",
     "profit": null

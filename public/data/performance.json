@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-14T02:27:28.723Z",
-  "trainingGames": 3357,
+  "trainedAt": "2026-12-15T08:38:15.549Z",
+  "trainingGames": 3359,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5487557383416508
+      "value": 0.5526354899861301
     },
     {
       "name": "Elo difference",
-      "value": 4.862797261540732
+      "value": 4.860255720891241
     },
     {
       "name": "recent margin difference",
-      "value": 1.0853866674067314
+      "value": 1.0865767775758413
     },
     {
       "name": "offense difference",
-      "value": 1.1432430095915362
+      "value": 1.1486798623463168
     },
     {
       "name": "defense difference",
-      "value": -0.05785634218561756
+      "value": -0.062103084771169464
     },
     {
       "name": "rest advantage",
-      "value": 1.1539660114425496
+      "value": 1.1540432057767107
     }
   ],
   "source": "nflverse regular-season game results",
@@ -471,8 +471,8 @@
       "coverProbability": 0.696078431372549,
       "capturedAt": "2026-12-10T01:29:10.161Z",
       "modelVersion": "ridge-v1",
-      "status": "pending",
-      "profit": null
+      "status": "win",
+      "profit": 0.9259259259259259
     },
     {
       "eventId": "6174916c7e2df8d1b80a88cfbd259d44",
@@ -484,6 +484,34 @@
       "price": -101,
       "coverProbability": 0.5196078431372549,
       "capturedAt": "2026-12-13T02:50:51.396Z",
+      "modelVersion": "ridge-v1",
+      "status": "loss",
+      "profit": -1
+    },
+    {
+      "eventId": "99719df35bc2efdcc72096f865ed8841",
+      "homeTeam": "Green Bay Packers",
+      "awayTeam": "Miami Dolphins",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "team": "Miami Dolphins",
+      "spread": 13.5,
+      "price": -104,
+      "coverProbability": 0.6053921568627451,
+      "capturedAt": "2026-12-15T08:38:16.340Z",
+      "modelVersion": "ridge-v1",
+      "status": "pending",
+      "profit": null
+    },
+    {
+      "eventId": "790af233087803c297861901ffa271d7",
+      "homeTeam": "Los Angeles Chargers",
+      "awayTeam": "San Francisco 49ers",
+      "kickoff": "2026-12-18T01:15:00Z",
+      "team": "Los Angeles Chargers",
+      "spread": 11.5,
+      "price": -110,
+      "coverProbability": 0.5649509803921569,
+      "capturedAt": "2026-12-15T08:38:16.340Z",
       "modelVersion": "ridge-v1",
       "status": "pending",
       "profit": null
