@@ -1,6 +1,6 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-15T08:38:15.549Z",
+  "trainedAt": "2026-12-16T05:01:12.727Z",
   "trainingGames": 3359,
   "evaluations": [
     {
@@ -512,6 +512,20 @@
       "price": -110,
       "coverProbability": 0.5649509803921569,
       "capturedAt": "2026-12-15T08:38:16.340Z",
+      "modelVersion": "ridge-v1",
+      "status": "pending",
+      "profit": null
+    },
+    {
+      "eventId": "784568b1df055bf7eb8780c110d5e910",
+      "homeTeam": "Buffalo Bills",
+      "awayTeam": "Chicago Bears",
+      "kickoff": "2026-12-20T01:20:00Z",
+      "team": "Buffalo Bills",
+      "spread": -3,
+      "price": 102,
+      "coverProbability": 0.5098039215686274,
+      "capturedAt": "2026-12-16T05:01:13.371Z",
       "modelVersion": "ridge-v1",
       "status": "pending",
       "profit": null
