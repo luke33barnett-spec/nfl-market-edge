@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "capturedAt": "2026-12-16T05:01:13.371Z",
-  "creditsRemaining": 481,
+  "capturedAt": "2026-12-16T20:15:57.013Z",
+  "creditsRemaining": 480,
   "games": [
     {
       "id": "790af233087803c297861901ffa271d7",
@@ -10,133 +10,133 @@
       "awayTeam": "San Francisco 49ers",
       "kickoff": "2026-12-18T01:15:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Los Angeles Chargers",
           "spread": 10.5,
-          "price": -106,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "San Francisco 49ers",
           "spread": -10.5,
-          "price": -114,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -109,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Los Angeles Chargers",
           "spread": 11,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "San Francisco 49ers",
           "spread": -11,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Los Angeles Chargers",
           "spread": 10.5,
           "price": -105,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "San Francisco 49ers",
           "spread": -10.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Los Angeles Chargers",
-          "spread": 11,
-          "price": -112,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "spread": 10.5,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "San Francisco 49ers",
-          "spread": -11,
-          "price": 101,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "spread": -10.5,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Los Angeles Chargers",
           "spread": 11,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "San Francisco 49ers",
           "spread": -11,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Los Angeles Chargers",
-          "spread": 11,
+          "spread": 10.5,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "San Francisco 49ers",
+          "spread": -10.5,
           "price": -113,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "San Francisco 49ers",
-          "spread": -11,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Los Angeles Chargers",
           "spread": 10.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "San Francisco 49ers",
           "spread": -10.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Los Angeles Chargers",
           "spread": 10.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
+          "team": "San Francisco 49ers",
+          "spread": -10.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Los Angeles Chargers",
+          "spread": 10.5,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:03Z"
+        },
+        {
+          "bookmaker": "Bovada",
           "team": "San Francisco 49ers",
           "spread": -10.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Los Angeles Chargers",
-          "spread": 11,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:00:43Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "San Francisco 49ers",
-          "spread": -11,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -1132,6 +1132,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": 11
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": 10.5
         }
       ],
       "split": {
@@ -1139,10 +1143,10 @@
         "team": "Los Angeles Chargers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T04:05:46.895Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 17.66,
-        "moneyPct": 11.95,
+        "capturedAt": "2026-12-16T19:05:45.762Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 17.13,
+        "moneyPct": 19.6,
         "market": "spreads",
         "sourceEventId": "sr:match:71516142"
       }
@@ -1153,133 +1157,133 @@
       "awayTeam": "Seattle Seahawks",
       "kickoff": "2026-12-19T22:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Philadelphia Eagles",
           "spread": 11.5,
           "price": -111,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Seattle Seahawks",
           "spread": -11.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Philadelphia Eagles",
-          "spread": 12,
+          "spread": 11.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Seattle Seahawks",
-          "spread": -12,
+          "spread": -11.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Philadelphia Eagles",
-          "spread": 10.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "spread": 11.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
+          "team": "Seattle Seahawks",
+          "spread": -11.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Philadelphia Eagles",
+          "spread": 11.5,
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Seattle Seahawks",
+          "spread": -11.5,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Philadelphia Eagles",
+          "spread": 11.5,
+          "price": -116,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Seattle Seahawks",
+          "spread": -11.5,
+          "price": 105,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Philadelphia Eagles",
+          "spread": 10.5,
+          "price": -114,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetRivers",
           "team": "Seattle Seahawks",
           "spread": -10.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:01:00Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Philadelphia Eagles",
-          "spread": 12,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Seattle Seahawks",
-          "spread": -12,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Philadelphia Eagles",
-          "spread": 12,
-          "price": -108,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Seattle Seahawks",
-          "spread": -12,
-          "price": -102,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Philadelphia Eagles",
-          "spread": 11.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Seattle Seahawks",
-          "spread": -11.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Philadelphia Eagles",
           "spread": 12,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Seattle Seahawks",
           "spread": -12,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Philadelphia Eagles",
           "spread": 11.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Seattle Seahawks",
           "spread": -11.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Philadelphia Eagles",
           "spread": 11,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Seattle Seahawks",
           "spread": -11,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -2267,6 +2271,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": 11.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": 11.5
         }
       ],
       "split": {
@@ -2274,10 +2282,10 @@
         "team": "Philadelphia Eagles",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:44.700Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 17.8,
-        "moneyPct": 8.71,
+        "capturedAt": "2026-12-16T20:05:47.552Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 16.24,
+        "moneyPct": 9.71,
         "market": "spreads",
         "sourceEventId": "sr:match:71516144"
       }
@@ -2288,133 +2296,133 @@
       "awayTeam": "Chicago Bears",
       "kickoff": "2026-12-20T01:20:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Buffalo Bills",
           "spread": -3,
-          "price": -103,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -101,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Chicago Bears",
           "spread": 3,
-          "price": -117,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -118,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Buffalo Bills",
           "spread": -2.5,
           "price": -120,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Chicago Bears",
           "spread": 2.5,
           "price": 100,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
-          "team": "Buffalo Bills",
-          "spread": -2.5,
-          "price": -120,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Chicago Bears",
-          "spread": 2.5,
-          "price": 100,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Buffalo Bills",
-          "spread": -2.5,
-          "price": -116,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Chicago Bears",
-          "spread": 2.5,
-          "price": 105,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Buffalo Bills",
-          "spread": -2.5,
-          "price": -114,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Chicago Bears",
-          "spread": 2.5,
-          "price": -107,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Buffalo Bills",
-          "spread": -2,
-          "price": -120,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Chicago Bears",
-          "spread": 2,
-          "price": 100,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "Buffalo Bills",
-          "spread": -2.5,
-          "price": -115,
-          "updatedAt": "2026-12-16T04:59:04Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "Chicago Bears",
-          "spread": 2.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T04:59:04Z"
-        },
-        {
-          "bookmaker": "BetMGM",
           "team": "Buffalo Bills",
           "spread": -3,
-          "price": -102,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -101,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Chicago Bears",
+          "spread": 3,
+          "price": -119,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Buffalo Bills",
+          "spread": -3,
+          "price": 104,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Chicago Bears",
+          "spread": 3,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Buffalo Bills",
+          "spread": -3,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Chicago Bears",
+          "spread": 3,
+          "price": -117,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Buffalo Bills",
+          "spread": -3,
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:34Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Chicago Bears",
+          "spread": 3,
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:34Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Buffalo Bills",
+          "spread": -3,
+          "price": 100,
+          "updatedAt": "2026-12-16T20:14:18Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Chicago Bears",
+          "spread": 3,
+          "price": -120,
+          "updatedAt": "2026-12-16T20:14:18Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Buffalo Bills",
+          "spread": -2.5,
+          "price": -118,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Chicago Bears",
-          "spread": 3,
-          "price": -118,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "spread": 2.5,
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Buffalo Bills",
           "spread": -3,
           "price": 102,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Chicago Bears",
           "spread": 3,
           "price": -122,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -3398,6 +3406,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -2.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -3
         }
       ],
       "split": {
@@ -3405,10 +3417,10 @@
         "team": "Buffalo Bills",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T04:05:46.219Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 39.28,
-        "moneyPct": 45.28,
+        "capturedAt": "2026-12-16T19:05:44.263Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 35.92,
+        "moneyPct": 48.16,
         "market": "spreads",
         "sourceEventId": "sr:match:71516146"
       }
@@ -3419,133 +3431,133 @@
       "awayTeam": "Atlanta Falcons",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -111,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Atlanta Falcons",
-          "spread": 5.5,
-          "price": -113,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "spread": 5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Washington Commanders",
-          "spread": -5.5,
-          "price": -109,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "spread": -5,
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Atlanta Falcons",
           "spread": 5.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Washington Commanders",
           "spread": -5.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -4529,6 +4541,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -5.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -5.5
         }
       ],
       "split": {
@@ -4536,10 +4552,10 @@
         "team": "Washington Commanders",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:47.829Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 70.3,
-        "moneyPct": 55.94,
+        "capturedAt": "2026-12-16T20:05:46.605Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 70.33,
+        "moneyPct": 61.44,
         "market": "spreads",
         "sourceEventId": "sr:match:71516162"
       }
@@ -4550,133 +4566,133 @@
       "awayTeam": "Baltimore Ravens",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -104,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Baltimore Ravens",
           "spread": 2,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Pittsburgh Steelers",
           "spread": -2,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -103,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -107,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Baltimore Ravens",
-          "spread": 3,
-          "price": -121,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "spread": 2.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Pittsburgh Steelers",
-          "spread": -3,
-          "price": -109,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "spread": -2.5,
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Baltimore Ravens",
           "spread": 2.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -5660,6 +5676,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -2.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -2.5
         }
       ],
       "split": {
@@ -5667,10 +5687,10 @@
         "team": "Pittsburgh Steelers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:48.035Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 55.11,
-        "moneyPct": 71.33,
+        "capturedAt": "2026-12-16T20:05:50.826Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 53.66,
+        "moneyPct": 69.12,
         "market": "spreads",
         "sourceEventId": "sr:match:71516156"
       }
@@ -5681,133 +5701,133 @@
       "awayTeam": "Cincinnati Bengals",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -106,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -113,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -107,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -113,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -102,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -108,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Carolina Panthers",
           "spread": 3.5,
-          "price": -121,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -117,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
-          "price": -103,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -106,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Cincinnati Bengals",
           "spread": -3.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -6791,6 +6811,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": 3.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": 3.5
         }
       ],
       "split": {
@@ -6798,10 +6822,10 @@
         "team": "Carolina Panthers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T04:05:46.769Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 45.4,
-        "moneyPct": 49.87,
+        "capturedAt": "2026-12-16T19:05:47.516Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 44.69,
+        "moneyPct": 46.6,
         "market": "spreads",
         "sourceEventId": "sr:match:71516148"
       }
@@ -6812,133 +6836,133 @@
       "awayTeam": "Cleveland Browns",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Cleveland Browns",
           "spread": 3,
           "price": -120,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New York Giants",
           "spread": -3,
-          "price": 100,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": 101,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Cleveland Browns",
-          "spread": 2.5,
-          "price": 100,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "spread": 3,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New York Giants",
-          "spread": -2.5,
-          "price": -120,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "spread": -3,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Cleveland Browns",
           "spread": 3,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New York Giants",
           "spread": -3,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Cleveland Browns",
           "spread": 3,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New York Giants",
           "spread": -3,
           "price": 100,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Cleveland Browns",
-          "spread": 3,
-          "price": -124,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "New York Giants",
-          "spread": -3,
+          "spread": 2.5,
           "price": -106,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "New York Giants",
+          "spread": -2.5,
+          "price": -117,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Cleveland Browns",
           "spread": 3,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New York Giants",
           "spread": -3,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Cleveland Browns",
           "spread": 3,
           "price": -118,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New York Giants",
           "spread": -3,
           "price": -102,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Cleveland Browns",
           "spread": 3,
           "price": -115,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New York Giants",
           "spread": -3,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Cleveland Browns",
           "spread": 3,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New York Giants",
           "spread": -3,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -7922,6 +7946,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -3
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -3
         }
       ],
       "split": {
@@ -7929,10 +7957,10 @@
         "team": "New York Giants",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:46.700Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 30.96,
-        "moneyPct": 33.52,
+        "capturedAt": "2026-12-16T20:05:51.109Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 30.47,
+        "moneyPct": 30.2,
         "market": "spreads",
         "sourceEventId": "sr:match:71516154"
       }
@@ -7943,133 +7971,133 @@
       "awayTeam": "Miami Dolphins",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -109,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Green Bay Packers",
           "spread": -13.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Green Bay Packers",
           "spread": -13,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Miami Dolphins",
           "spread": 13,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Green Bay Packers",
           "spread": -13.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Miami Dolphins",
           "spread": 13.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -9049,6 +9077,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -13.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -13.5
         }
       ],
       "split": {
@@ -9056,10 +9088,10 @@
         "team": "Green Bay Packers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:45.111Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 79.85,
-        "moneyPct": 84.79,
+        "capturedAt": "2026-12-16T20:05:44.623Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 79.95,
+        "moneyPct": 84.01,
         "market": "spreads",
         "sourceEventId": "sr:match:71516150"
       }
@@ -9070,133 +9102,133 @@
       "awayTeam": "Jacksonville Jaguars",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Houston Texans",
-          "spread": -3.5,
-          "price": 100,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "spread": -3,
+          "price": -103,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -120,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "FanDuel",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:01:00Z"
-        },
-        {
-          "bookmaker": "FanDuel",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:01:00Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": 101,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -114,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": 100,
-          "updatedAt": "2026-12-16T04:59:04Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
-          "price": -120,
-          "updatedAt": "2026-12-16T04:59:04Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Houston Texans",
-          "spread": -3.5,
-          "price": -103,
-          "updatedAt": "2026-12-16T05:00:43Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Jacksonville Jaguars",
-          "spread": 3.5,
+          "spread": 3,
           "price": -117,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": -101,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -109,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": -114,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -109,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:34Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:34Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -118,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:18Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:18Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Houston Texans",
+          "spread": -3,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:03Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Jacksonville Jaguars",
+          "spread": 3,
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -10180,6 +10212,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -3.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -3
         }
       ],
       "split": {
@@ -10187,10 +10223,10 @@
         "team": "Houston Texans",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T04:05:46.698Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 20.51,
-        "moneyPct": 12.69,
+        "capturedAt": "2026-12-16T19:05:48.135Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 19.06,
+        "moneyPct": 11.73,
         "market": "spreads",
         "sourceEventId": "sr:match:71516152"
       }
@@ -10201,133 +10237,133 @@
       "awayTeam": "Indianapolis Colts",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Indianapolis Colts",
-          "spread": 1.5,
-          "price": -124,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "spread": -1.5,
+          "price": 102,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Tennessee Titans",
-          "spread": -1.5,
-          "price": 103,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Indianapolis Colts",
-          "spread": 0,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Tennessee Titans",
-          "spread": 0,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "FanDuel",
-          "team": "Indianapolis Colts",
           "spread": 1.5,
-          "price": -120,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "price": -123,
+          "updatedAt": "2026-12-16T20:14:57Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Indianapolis Colts",
+          "spread": 0,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:34Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Tennessee Titans",
+          "spread": 0,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "FanDuel",
-          "team": "Tennessee Titans",
+          "team": "Indianapolis Colts",
           "spread": -1.5,
           "price": 100,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Tennessee Titans",
+          "spread": 1.5,
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Indianapolis Colts",
           "spread": 0,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Tennessee Titans",
           "spread": 0,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Indianapolis Colts",
           "spread": 0,
-          "price": -113,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "price": -109,
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Tennessee Titans",
           "spread": 0,
-          "price": 102,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "price": -101,
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
-          "team": "Indianapolis Colts",
-          "spread": 0.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Tennessee Titans",
-          "spread": -0.5,
-          "price": -118,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetMGM",
           "team": "Indianapolis Colts",
           "spread": 1,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Tennessee Titans",
+          "spread": -1,
+          "price": -114,
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Indianapolis Colts",
+          "spread": -1,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Tennessee Titans",
-          "spread": -1,
-          "price": -102,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "spread": 1,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Indianapolis Colts",
           "spread": -1,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Tennessee Titans",
           "spread": 1,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Indianapolis Colts",
           "spread": -1,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Tennessee Titans",
           "spread": 1,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -11311,6 +11347,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": 0
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": 1
         }
       ],
       "split": {
@@ -11318,10 +11358,10 @@
         "team": "Tennessee Titans",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:45.423Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 46.25,
-        "moneyPct": 28.84,
+        "capturedAt": "2026-12-16T20:05:46.484Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 44.3,
+        "moneyPct": 31.64,
         "market": "spreads",
         "sourceEventId": "sr:match:71516160"
       }
@@ -11332,133 +11372,133 @@
       "awayTeam": "New Orleans Saints",
       "kickoff": "2026-12-20T18:00:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -104,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -115,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -105,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New Orleans Saints",
           "spread": 6.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New Orleans Saints",
           "spread": 6.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Tampa Bay Buccaneers",
           "spread": -6.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -12442,6 +12482,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -6.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -6.5
         }
       ],
       "split": {
@@ -12449,10 +12493,10 @@
         "team": "Tampa Bay Buccaneers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:46.187Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 62.18,
-        "moneyPct": 55.17,
+        "capturedAt": "2026-12-16T20:05:46.695Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 63.14,
+        "moneyPct": 64.07,
         "market": "spreads",
         "sourceEventId": "sr:match:71516158"
       }
@@ -12463,133 +12507,133 @@
       "awayTeam": "New York Jets",
       "kickoff": "2026-12-20T21:05:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New York Jets",
           "spread": -4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Arizona Cardinals",
           "spread": 4.5,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New York Jets",
           "spread": -4.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Arizona Cardinals",
-          "spread": 4,
-          "price": -106,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "spread": 4.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New York Jets",
-          "spread": -4,
-          "price": -114,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "spread": -4.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Arizona Cardinals",
-          "spread": 4,
-          "price": -101,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "spread": 4.5,
+          "price": -103,
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New York Jets",
-          "spread": -4,
-          "price": -109,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "spread": -4.5,
+          "price": -107,
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -118,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New York Jets",
           "spread": -4.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Arizona Cardinals",
-          "spread": 4,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "spread": 4.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New York Jets",
-          "spread": -4,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "spread": -4.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New York Jets",
           "spread": -4.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New York Jets",
           "spread": -4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Arizona Cardinals",
           "spread": 5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New York Jets",
           "spread": -5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -13573,6 +13617,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": 4.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": 4.5
         }
       ],
       "split": {
@@ -13580,10 +13628,10 @@
         "team": "Arizona Cardinals",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:48.324Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 52.03,
-        "moneyPct": 47.08,
+        "capturedAt": "2026-12-16T20:05:49.662Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 48.87,
+        "moneyPct": 41.98,
         "market": "spreads",
         "sourceEventId": "sr:match:71516164"
       }
@@ -13594,133 +13642,133 @@
       "awayTeam": "Dallas Cowboys",
       "kickoff": "2026-12-20T21:25:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Dallas Cowboys",
           "spread": 3.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -117,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Los Angeles Rams",
           "spread": -3.5,
-          "price": -109,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -102,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Dallas Cowboys",
           "spread": 3.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Los Angeles Rams",
           "spread": -3.5,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Dallas Cowboys",
           "spread": 3,
           "price": 100,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Los Angeles Rams",
           "spread": -3,
           "price": -120,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Dallas Cowboys",
           "spread": 3,
           "price": 108,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Los Angeles Rams",
           "spread": -3,
           "price": -119,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Dallas Cowboys",
           "spread": 3.5,
-          "price": -109,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Los Angeles Rams",
           "spread": -3.5,
-          "price": -114,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -104,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Dallas Cowboys",
           "spread": 3.5,
-          "price": -115,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Los Angeles Rams",
           "spread": -3.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Dallas Cowboys",
           "spread": 3.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -118,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Los Angeles Rams",
           "spread": -3.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -102,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Dallas Cowboys",
-          "spread": 3.5,
-          "price": -117,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "spread": 3,
+          "price": 102,
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Los Angeles Rams",
-          "spread": -3.5,
-          "price": -103,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "spread": -3,
+          "price": -122,
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Dallas Cowboys",
           "spread": 3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Los Angeles Rams",
           "spread": -3.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         }
       ],
       "firstQuotes": [
@@ -14704,6 +14752,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -3.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -3.5
         }
       ],
       "split": {
@@ -14711,10 +14763,10 @@
         "team": "Los Angeles Rams",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:47.097Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 48.21,
-        "moneyPct": 63.49,
+        "capturedAt": "2026-12-16T20:05:49.097Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 50.64,
+        "moneyPct": 60.97,
         "market": "spreads",
         "sourceEventId": "sr:match:71516166"
       }
@@ -14725,133 +14777,133 @@
       "awayTeam": "Denver Broncos",
       "kickoff": "2026-12-20T21:25:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Denver Broncos",
-          "spread": -6.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "spread": -7,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Las Vegas Raiders",
+          "spread": 7,
+          "price": -111,
+          "updatedAt": "2026-12-16T20:14:57Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Denver Broncos",
+          "spread": -6.5,
+          "price": -120,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Las Vegas Raiders",
           "spread": 6.5,
+          "price": 100,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Denver Broncos",
+          "spread": -7,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Las Vegas Raiders",
+          "spread": 7,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:14Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Denver Broncos",
+          "spread": -7,
+          "price": -101,
+          "updatedAt": "2026-12-16T20:15:18Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Las Vegas Raiders",
+          "spread": 7,
           "price": -109,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
-          "bookmaker": "FanDuel",
+          "bookmaker": "BetRivers",
           "team": "Denver Broncos",
-          "spread": -6.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "spread": -7,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
-          "bookmaker": "FanDuel",
+          "bookmaker": "BetRivers",
           "team": "Las Vegas Raiders",
-          "spread": 6.5,
+          "spread": 7,
           "price": -115,
-          "updatedAt": "2026-12-16T05:01:00Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Denver Broncos",
-          "spread": -6.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Las Vegas Raiders",
-          "spread": 6.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Denver Broncos",
-          "spread": -6.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Las Vegas Raiders",
-          "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2026-12-16T04:59:59Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Denver Broncos",
-          "spread": -6.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Las Vegas Raiders",
-          "spread": 6.5,
-          "price": -114,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Denver Broncos",
-          "spread": -6.5,
+          "spread": -7,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Las Vegas Raiders",
-          "spread": 6.5,
+          "spread": 7,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:34Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Denver Broncos",
-          "spread": -6.5,
+          "spread": -7,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Las Vegas Raiders",
+          "spread": 7,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Las Vegas Raiders",
-          "spread": 6.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Denver Broncos",
-          "spread": -6.5,
+          "spread": -7,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Las Vegas Raiders",
-          "spread": 6.5,
+          "spread": 7,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Denver Broncos",
-          "spread": -6.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "spread": -7,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Las Vegas Raiders",
-          "spread": 6.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "spread": 7,
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -15835,6 +15887,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": 6.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": 7
         }
       ],
       "split": {
@@ -15842,10 +15898,10 @@
         "team": "Las Vegas Raiders",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:47.520Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 35.85,
-        "moneyPct": 30,
+        "capturedAt": "2026-12-16T20:05:51.277Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 34.54,
+        "moneyPct": 29.02,
         "market": "spreads",
         "sourceEventId": "sr:match:71516168"
       }
@@ -15856,133 +15912,133 @@
       "awayTeam": "Detroit Lions",
       "kickoff": "2026-12-21T01:20:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Detroit Lions",
           "spread": 4.5,
-          "price": -107,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -112,
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Minnesota Vikings",
           "spread": -4.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "FanDuel",
-          "team": "Detroit Lions",
-          "spread": 4.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
-        },
-        {
-          "bookmaker": "FanDuel",
-          "team": "Minnesota Vikings",
-          "spread": -4.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Detroit Lions",
-          "spread": 4.5,
           "price": -107,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Detroit Lions",
+          "spread": 4.5,
+          "price": -116,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "FanDuel",
+          "team": "Minnesota Vikings",
+          "spread": -4.5,
+          "price": -104,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Detroit Lions",
+          "spread": 4,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Minnesota Vikings",
-          "spread": -4.5,
-          "price": -113,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "spread": -4,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Detroit Lions",
-          "spread": 4.5,
+          "spread": 4,
           "price": -102,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Minnesota Vikings",
-          "spread": -4.5,
+          "spread": -4,
           "price": -108,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Detroit Lions",
-          "spread": 5,
-          "price": -113,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "spread": 4.5,
+          "price": -109,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
-          "team": "Minnesota Vikings",
-          "spread": -5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:11Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Detroit Lions",
-          "spread": 4.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Minnesota Vikings",
-          "spread": -4.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Detroit Lions",
-          "spread": 4.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Minnesota Vikings",
-          "spread": -4.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Detroit Lions",
-          "spread": 4.5,
-          "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
-        },
-        {
-          "bookmaker": "Bovada",
           "team": "Minnesota Vikings",
           "spread": -4.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:28Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Detroit Lions",
+          "spread": 4,
+          "price": -105,
+          "updatedAt": "2026-12-16T20:15:35Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Minnesota Vikings",
+          "spread": -4,
+          "price": -115,
+          "updatedAt": "2026-12-16T20:15:35Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Detroit Lions",
+          "spread": 4,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Minnesota Vikings",
+          "spread": -4,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Detroit Lions",
+          "spread": 4,
+          "price": -108,
+          "updatedAt": "2026-12-16T20:15:03Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Minnesota Vikings",
+          "spread": -4,
+          "price": -112,
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Detroit Lions",
           "spread": 4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Minnesota Vikings",
           "spread": -4.5,
           "price": -110,
-          "updatedAt": "2026-12-16T04:59:04Z"
+          "updatedAt": "2026-12-16T20:14:18Z"
         }
       ],
       "firstQuotes": [
@@ -16966,6 +17022,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -4.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -4
         }
       ],
       "split": {
@@ -16973,10 +17033,10 @@
         "team": "Minnesota Vikings",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:44.976Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 26.59,
-        "moneyPct": 24.2,
+        "capturedAt": "2026-12-16T20:05:47.501Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 26.1,
+        "moneyPct": 23.72,
         "market": "spreads",
         "sourceEventId": "sr:match:71516170"
       }
@@ -16987,119 +17047,133 @@
       "awayTeam": "New England Patriots",
       "kickoff": "2026-12-22T01:15:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-16T05:01:13.371Z",
+      "capturedAt": "2026-12-16T20:15:57.013Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -109,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:14:57Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Kansas City Chiefs",
           "spread": -11,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:35Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New England Patriots",
           "spread": 11,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:08Z"
+          "updatedAt": "2026-12-16T20:15:35Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -110,
-          "updatedAt": "2026-12-16T05:01:00Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Kansas City Chiefs",
           "spread": -11,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New England Patriots",
           "spread": 11,
           "price": -110,
-          "updatedAt": "2026-12-16T05:00:42Z"
+          "updatedAt": "2026-12-16T20:15:14Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Kansas City Chiefs",
           "spread": -11,
           "price": -101,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New England Patriots",
           "spread": 11,
           "price": -109,
-          "updatedAt": "2026-12-16T04:59:59Z"
+          "updatedAt": "2026-12-16T20:15:18Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -107,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New England Patriots",
           "spread": 10.5,
-          "price": -110,
-          "updatedAt": "2026-12-16T05:00:11Z"
+          "price": -114,
+          "updatedAt": "2026-12-16T20:15:28Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
-          "price": -112,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "price": -110,
+          "updatedAt": "2026-12-16T20:15:52Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:39Z"
+          "updatedAt": "2026-12-16T20:15:52Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Kansas City Chiefs",
+          "spread": -10.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:18Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "New England Patriots",
+          "spread": 10.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:18Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
           "price": -108,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -112,
-          "updatedAt": "2026-12-16T05:00:43Z"
+          "updatedAt": "2026-12-16T20:15:03Z"
         }
       ],
       "firstQuotes": [
@@ -17230,6 +17304,22 @@
           "price": -112,
           "updatedAt": "2026-12-15T08:36:34Z",
           "capturedAt": "2026-12-15T08:38:16.340Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Kansas City Chiefs",
+          "spread": -10.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:18Z",
+          "capturedAt": "2026-12-16T20:15:57.013Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "New England Patriots",
+          "spread": 10.5,
+          "price": -110,
+          "updatedAt": "2026-12-16T20:14:18Z",
+          "capturedAt": "2026-12-16T20:15:57.013Z"
         }
       ],
       "predictedHomeMargin": 2.728114611238845,
@@ -18063,6 +18153,10 @@
         {
           "capturedAt": "2026-12-16T05:01:13.371Z",
           "homeSpread": -10.5
+        },
+        {
+          "capturedAt": "2026-12-16T20:15:57.013Z",
+          "homeSpread": -10.5
         }
       ],
       "split": {
@@ -18070,10 +18164,10 @@
         "team": "Kansas City Chiefs",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-16T03:05:44.841Z",
-        "observedAt": "2026-12-16T05:01:13.371Z",
-        "ticketsPct": 51.28,
-        "moneyPct": 51.99,
+        "capturedAt": "2026-12-16T20:05:48.728Z",
+        "observedAt": "2026-12-16T20:15:57.013Z",
+        "ticketsPct": 52.18,
+        "moneyPct": 49.84,
         "market": "spreads",
         "sourceEventId": "sr:match:71516172"
       }
@@ -18097,7 +18191,7 @@
     "matched": 16,
     "unmatched": 0,
     "invalid": 0,
-    "observedAt": "2026-12-16T05:01:13.371Z"
+    "observedAt": "2026-12-16T20:15:57.013Z"
   },
   "notice": "Odds collected from The Odds API. Sharp action is inferred, not identified. Public splits are optional and specific to their source; SBD figures are aggregate percentages. Model probabilities are experimental."
 }
