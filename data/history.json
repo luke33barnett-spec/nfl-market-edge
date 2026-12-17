@@ -29850,6 +29850,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": 10.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": 10.5
       }
     ]
   },
@@ -30024,6 +30028,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": 11.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": 11.5
       }
     ]
   },
@@ -30193,6 +30201,10 @@
       },
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
         "homeSpread": -3
       }
     ]
@@ -30364,6 +30376,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -30533,6 +30549,10 @@
       },
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
         "homeSpread": -2.5
       }
     ]
@@ -30704,6 +30724,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": 3.5
       }
     ]
   },
@@ -30874,6 +30898,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -31039,6 +31067,10 @@
       },
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
+        "homeSpread": -13.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
         "homeSpread": -13.5
       }
     ]
@@ -31210,6 +31242,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -31379,6 +31415,10 @@
       },
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
+        "homeSpread": 1
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
         "homeSpread": 1
       }
     ]
@@ -31550,6 +31590,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -31719,6 +31763,10 @@
       },
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
+        "homeSpread": 4.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
         "homeSpread": 4.5
       }
     ]
@@ -31890,6 +31938,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -3.5
       }
     ]
   },
@@ -32059,6 +32111,10 @@
       },
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
+        "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
         "homeSpread": 7
       }
     ]
@@ -32230,6 +32286,10 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -4
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -4.5
       }
     ]
   },
@@ -32396,6 +32456,116 @@
       {
         "capturedAt": "2026-12-16T20:15:57.013Z",
         "homeSpread": -10.5
+      },
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": -10.5
+      }
+    ]
+  },
+  "3f226ec5402c6ec4d84a59be80c2fa67": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Houston Texans",
+        "spread": -6.5,
+        "price": -115,
+        "updatedAt": "2026-12-17T03:13:24Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Philadelphia Eagles",
+        "spread": 6.5,
+        "price": -104,
+        "updatedAt": "2026-12-17T03:13:24Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Houston Texans",
+        "spread": -6.5,
+        "price": -105,
+        "updatedAt": "2026-12-17T03:14:09Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Philadelphia Eagles",
+        "spread": 6.5,
+        "price": -115,
+        "updatedAt": "2026-12-17T03:14:09Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Houston Texans",
+        "spread": -6,
+        "price": -110,
+        "updatedAt": "2026-12-17T03:14:00Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Philadelphia Eagles",
+        "spread": 6,
+        "price": -110,
+        "updatedAt": "2026-12-17T03:14:00Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Houston Texans",
+        "spread": -6,
+        "price": -105,
+        "updatedAt": "2026-12-17T03:13:16Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Philadelphia Eagles",
+        "spread": 6,
+        "price": -105,
+        "updatedAt": "2026-12-17T03:13:16Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Houston Texans",
+        "spread": -6,
+        "price": -110,
+        "updatedAt": "2026-12-17T03:14:00Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Philadelphia Eagles",
+        "spread": 6,
+        "price": -110,
+        "updatedAt": "2026-12-17T03:14:00Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Houston Texans",
+        "spread": -6.5,
+        "price": -109,
+        "updatedAt": "2026-12-17T03:12:53Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Philadelphia Eagles",
+        "spread": 6.5,
+        "price": -112,
+        "updatedAt": "2026-12-17T03:12:53Z",
+        "capturedAt": "2026-12-17T03:14:23.951Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-17T03:14:23.951Z",
+        "homeSpread": 6.5
       }
     ]
   }
