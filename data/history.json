@@ -30044,6 +30044,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 11.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": 11.5
       }
     ]
   },
@@ -30225,6 +30229,10 @@
       },
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": -3
       }
     ]
@@ -30408,6 +30416,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -30589,6 +30601,10 @@
       },
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": -2.5
       }
     ]
@@ -30772,6 +30788,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": 3.5
       }
     ]
   },
@@ -30954,6 +30974,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -31131,6 +31155,10 @@
       },
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -13.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": -13.5
       }
     ]
@@ -31314,6 +31342,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -4
       }
     ]
   },
@@ -31495,6 +31527,10 @@
       },
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 1
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": 1
       }
     ]
@@ -31678,6 +31714,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -31859,6 +31899,10 @@
       },
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": 5.5
       }
     ]
@@ -32042,6 +32086,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -3.5
       }
     ]
   },
@@ -32223,6 +32271,10 @@
       },
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": 7
       }
     ]
@@ -32406,6 +32458,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -4.5
       }
     ]
   },
@@ -32584,6 +32640,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -10.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": -10.5
       }
     ]
   },
@@ -32730,6 +32790,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -32867,6 +32931,10 @@
     "observations": [
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": -4.5
       }
     ]
@@ -33006,6 +33074,10 @@
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -33143,6 +33215,10 @@
     "observations": [
       {
         "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -5
+      },
+      {
+        "capturedAt": "2026-12-18T16:45:37.111Z",
         "homeSpread": -5
       }
     ]
