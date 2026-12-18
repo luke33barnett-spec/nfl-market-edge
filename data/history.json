@@ -30040,6 +30040,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": 11.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 11.5
       }
     ]
   },
@@ -30217,6 +30221,10 @@
       },
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -3
       }
     ]
@@ -30396,6 +30404,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -5.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -5.5
       }
     ]
   },
@@ -30573,6 +30585,10 @@
       },
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
+        "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -2.5
       }
     ]
@@ -30752,6 +30768,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 3.5
       }
     ]
   },
@@ -30930,6 +30950,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -31103,6 +31127,10 @@
       },
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
+        "homeSpread": -13.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": -13.5
       }
     ]
@@ -31282,6 +31310,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -31459,6 +31491,10 @@
       },
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
+        "homeSpread": 1
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 1
       }
     ]
@@ -31638,6 +31674,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -6.5
       }
     ]
   },
@@ -31815,6 +31855,10 @@
       },
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
+        "homeSpread": 5.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 5.5
       }
     ]
@@ -31994,6 +32038,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -3.5
       }
     ]
   },
@@ -32171,6 +32219,10 @@
       },
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
+        "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
         "homeSpread": 7
       }
     ]
@@ -32350,6 +32402,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -4.5
       }
     ]
   },
@@ -32524,6 +32580,10 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": -10.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -10.5
       }
     ]
   },
@@ -32624,6 +32684,38 @@
         "price": -112,
         "updatedAt": "2026-12-17T03:12:53Z",
         "capturedAt": "2026-12-17T03:14:23.951Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Houston Texans",
+        "spread": -6.5,
+        "price": -108,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Philadelphia Eagles",
+        "spread": 6.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Houston Texans",
+        "spread": -6.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Philadelphia Eagles",
+        "spread": 6.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
       }
     ],
     "observations": [
@@ -32634,6 +32726,424 @@
       {
         "capturedAt": "2026-12-17T17:12:37.242Z",
         "homeSpread": 6.5
+      },
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 6.5
+      }
+    ]
+  },
+  "2828c07018dfafbe96aba205809cc7ac": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:50Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:50Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Chicago Bears",
+        "spread": -5.5,
+        "price": 100,
+        "updatedAt": "2026-12-18T02:16:43Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Green Bay Packers",
+        "spread": 5.5,
+        "price": -120,
+        "updatedAt": "2026-12-18T02:16:43Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -108,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:13Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:13Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -105,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -105,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Chicago Bears",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:40Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Green Bay Packers",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:40Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -4.5
+      }
+    ]
+  },
+  "126f27c71e8130ef87de0d137e833d9b": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -118,
+        "updatedAt": "2026-12-18T02:16:50Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": -101,
+        "updatedAt": "2026-12-18T02:16:50Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -120,
+        "updatedAt": "2026-12-18T02:16:43Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": 100,
+        "updatedAt": "2026-12-18T02:16:43Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -118,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": -102,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -120,
+        "updatedAt": "2026-12-18T02:16:13Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": 100,
+        "updatedAt": "2026-12-18T02:16:13Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -120,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": 100,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Buffalo Bills",
+        "spread": -2.5,
+        "price": -116,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Denver Broncos",
+        "spread": 2.5,
+        "price": 105,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Buffalo Bills",
+        "spread": -3,
+        "price": -104,
+        "updatedAt": "2026-12-18T02:16:40Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Denver Broncos",
+        "spread": 3,
+        "price": -118,
+        "updatedAt": "2026-12-18T02:16:40Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": 2.5
+      }
+    ]
+  },
+  "f1af9705dbd2bbe4f1555f080ad06ba2": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Los Angeles Rams",
+        "spread": 4.5,
+        "price": -111,
+        "updatedAt": "2026-12-18T02:16:50Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Seattle Seahawks",
+        "spread": -4.5,
+        "price": -108,
+        "updatedAt": "2026-12-18T02:16:50Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Los Angeles Rams",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:43Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Seattle Seahawks",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:43Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Los Angeles Rams",
+        "spread": 5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetMGM",
+        "team": "Seattle Seahawks",
+        "spread": -5,
+        "price": -108,
+        "updatedAt": "2026-12-18T02:16:34Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Los Angeles Rams",
+        "spread": 5.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:13Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Seattle Seahawks",
+        "spread": -5.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:13Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Los Angeles Rams",
+        "spread": 5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Seattle Seahawks",
+        "spread": -5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:15:06Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Los Angeles Rams",
+        "spread": 5.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Seattle Seahawks",
+        "spread": -5.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Los Angeles Rams",
+        "spread": 5.5,
+        "price": -105,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Seattle Seahawks",
+        "spread": -5.5,
+        "price": -105,
+        "updatedAt": "2026-12-18T02:16:33Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Los Angeles Rams",
+        "spread": 4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:40Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Seattle Seahawks",
+        "spread": -4.5,
+        "price": -110,
+        "updatedAt": "2026-12-18T02:16:40Z",
+        "capturedAt": "2026-12-18T02:17:04.622Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-18T02:17:04.622Z",
+        "homeSpread": -5
       }
     ]
   }
