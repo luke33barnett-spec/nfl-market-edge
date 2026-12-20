@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-20T01:54:56.460Z",
-  "trainingGames": 3361,
+  "trainedAt": "2026-12-20T16:07:43.667Z",
+  "trainingGames": 3362,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5515049232032933
+      "value": 0.5518557686160845
     },
     {
       "name": "Elo difference",
-      "value": 4.860893515954825
+      "value": 4.861382793307457
     },
     {
       "name": "recent margin difference",
-      "value": 1.0875902199224485
+      "value": 1.087554638160952
     },
     {
       "name": "offense difference",
-      "value": 1.1479660570123567
+      "value": 1.1475884123813882
     },
     {
       "name": "defense difference",
-      "value": -0.06037583709067744
+      "value": -0.06003377422116128
     },
     {
       "name": "rest advantage",
-      "value": 1.153998408071204
+      "value": 1.1540573182333091
     }
   ],
   "source": "nflverse regular-season game results",
@@ -526,6 +526,20 @@
       "price": 102,
       "coverProbability": 0.5098039215686274,
       "capturedAt": "2026-12-16T05:01:13.371Z",
+      "modelVersion": "ridge-v1",
+      "status": "win",
+      "profit": 1.02
+    },
+    {
+      "eventId": "000fc688beb4fc004ecdad115d9adb1c",
+      "homeTeam": "Carolina Panthers",
+      "awayTeam": "Cincinnati Bengals",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "team": "Carolina Panthers",
+      "spread": 3,
+      "price": 105,
+      "coverProbability": 0.5232843137254902,
+      "capturedAt": "2026-12-20T16:07:44.841Z",
       "modelVersion": "ridge-v1",
       "status": "pending",
       "profit": null

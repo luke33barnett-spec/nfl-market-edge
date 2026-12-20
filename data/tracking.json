@@ -472,6 +472,20 @@
     "coverProbability": 0.5098039215686274,
     "capturedAt": "2026-12-16T05:01:13.371Z",
     "modelVersion": "ridge-v1",
+    "status": "win",
+    "profit": 1.02
+  },
+  {
+    "eventId": "000fc688beb4fc004ecdad115d9adb1c",
+    "homeTeam": "Carolina Panthers",
+    "awayTeam": "Cincinnati Bengals",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "team": "Carolina Panthers",
+    "spread": 3,
+    "price": 105,
+    "coverProbability": 0.5232843137254902,
+    "capturedAt": "2026-12-20T16:07:44.841Z",
+    "modelVersion": "ridge-v1",
     "status": "pending",
     "profit": null
   }
