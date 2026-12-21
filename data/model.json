@@ -1,18 +1,18 @@
 {
   "coefficients": [
-    1.2396340563122068,
-    0.5518557686160845,
-    4.861382793307457,
-    1.087554638160952,
-    1.1475884123813882,
-    -0.06003377422116128,
-    1.1540573182333091
+    1.2358652584525838,
+    0.5558926349917359,
+    4.846380653245014,
+    1.0823546350436515,
+    1.1657902374783626,
+    -0.08343560243541628,
+    1.0968595466950954
   ],
   "lambda": 30,
   "version": "ridge-v1",
-  "trainedAt": "2026-12-20T16:07:43.667Z",
+  "trainedAt": "2026-12-21T02:01:09.747Z",
   "season": 2026,
-  "trainingGames": 3362,
+  "trainingGames": 3373,
   "featureNames": [
     "home field",
     "Elo difference",
@@ -910,13 +910,8 @@
       "lastDate": "2026-12-19"
     },
     "ARI": {
-      "elo": 1413.6061816970284,
+      "elo": 1401.747890520904,
       "recent": [
-        {
-          "scored": 18,
-          "allowed": 16,
-          "margin": 2
-        },
         {
           "scored": 16,
           "allowed": 30,
@@ -951,9 +946,14 @@
           "scored": 39,
           "allowed": 38,
           "margin": 1
+        },
+        {
+          "scored": 14,
+          "allowed": 35,
+          "margin": -21
         }
       ],
-      "lastDate": "2026-12-06"
+      "lastDate": "2026-12-20"
     },
     "STL": {
       "elo": 1499.6382344738988,
@@ -961,13 +961,8 @@
       "lastDate": "2016-01-03"
     },
     "BAL": {
-      "elo": 1463.9815580832603,
+      "elo": 1467.7488652900352,
       "recent": [
-        {
-          "scored": 10,
-          "allowed": 13,
-          "margin": -3
-        },
         {
           "scored": 13,
           "allowed": 35,
@@ -1002,18 +997,18 @@
           "scored": 32,
           "allowed": 33,
           "margin": -1
+        },
+        {
+          "scored": 13,
+          "allowed": 13,
+          "margin": 0
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "IND": {
-      "elo": 1443.5187101757351,
+      "elo": 1432.7971525378605,
       "recent": [
-        {
-          "scored": 20,
-          "allowed": 26,
-          "margin": -6
-        },
         {
           "scored": 10,
           "allowed": 16,
@@ -1048,9 +1043,14 @@
           "scored": 27,
           "allowed": 0,
           "margin": 27
+        },
+        {
+          "scored": 14,
+          "allowed": 20,
+          "margin": -6
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "BUF": {
       "elo": 1634.4115254853518,
@@ -1099,13 +1099,8 @@
       "lastDate": "2026-12-19"
     },
     "NO": {
-      "elo": 1408.3150935072974,
+      "elo": 1421.6684693032196,
       "recent": [
-        {
-          "scored": 34,
-          "allowed": 27,
-          "margin": 7
-        },
         {
           "scored": 10,
           "allowed": 16,
@@ -1140,18 +1135,18 @@
           "scored": 35,
           "allowed": 52,
           "margin": -17
+        },
+        {
+          "scored": 32,
+          "allowed": 20,
+          "margin": 12
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "CAR": {
-      "elo": 1485.3966888257014,
+      "elo": 1495.0178974466264,
       "recent": [
-        {
-          "scored": 13,
-          "allowed": 43,
-          "margin": -30
-        },
         {
           "scored": 19,
           "allowed": 27,
@@ -1186,18 +1181,18 @@
           "scored": 52,
           "allowed": 35,
           "margin": 17
+        },
+        {
+          "scored": 45,
+          "allowed": 20,
+          "margin": 25
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "TEN": {
-      "elo": 1363.4055860151136,
+      "elo": 1374.1271436529883,
       "recent": [
-        {
-          "scored": 26,
-          "allowed": 20,
-          "margin": 6
-        },
         {
           "scored": 24,
           "allowed": 27,
@@ -1232,18 +1227,18 @@
           "scored": 24,
           "allowed": 31,
           "margin": -7
+        },
+        {
+          "scored": 20,
+          "allowed": 14,
+          "margin": 6
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "CIN": {
-      "elo": 1527.22982855835,
+      "elo": 1517.608619937425,
       "recent": [
-        {
-          "scored": 35,
-          "allowed": 13,
-          "margin": 22
-        },
         {
           "scored": 43,
           "allowed": 36,
@@ -1278,18 +1273,18 @@
           "scored": 30,
           "allowed": 20,
           "margin": 10
+        },
+        {
+          "scored": 20,
+          "allowed": 45,
+          "margin": -25
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "WAS": {
-      "elo": 1482.0035163629357,
+      "elo": 1469.0646914790989,
       "recent": [
-        {
-          "scored": 17,
-          "allowed": 23,
-          "margin": -6
-        },
         {
           "scored": 27,
           "allowed": 10,
@@ -1324,18 +1319,18 @@
           "scored": 22,
           "allowed": 19,
           "margin": 3
+        },
+        {
+          "scored": 21,
+          "allowed": 22,
+          "margin": -1
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "DAL": {
-      "elo": 1463.0575361974054,
+      "elo": 1456.778596332137,
       "recent": [
-        {
-          "scored": 13,
-          "allowed": 23,
-          "margin": -10
-        },
         {
           "scored": 38,
           "allowed": 21,
@@ -1370,9 +1365,14 @@
           "scored": 10,
           "allowed": 36,
           "margin": -26
+        },
+        {
+          "scored": 23,
+          "allowed": 30,
+          "margin": -7
         }
       ],
-      "lastDate": "2026-12-07"
+      "lastDate": "2026-12-20"
     },
     "SEA": {
       "elo": 1582.4545057799983,
@@ -1559,13 +1559,8 @@
       "lastDate": "2026-12-13"
     },
     "ATL": {
-      "elo": 1431.7963751541681,
+      "elo": 1444.735200038005,
       "recent": [
-        {
-          "scored": 23,
-          "allowed": 31,
-          "margin": -8
-        },
         {
           "scored": 29,
           "allowed": 20,
@@ -1600,9 +1595,14 @@
           "scored": 13,
           "allowed": 27,
           "margin": -14
+        },
+        {
+          "scored": 22,
+          "allowed": 21,
+          "margin": 1
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "MIN": {
       "elo": 1587.3014020183655,
@@ -1651,13 +1651,8 @@
       "lastDate": "2026-12-10"
     },
     "NYJ": {
-      "elo": 1403.2835642320167,
+      "elo": 1415.141855408141,
       "recent": [
-        {
-          "scored": 19,
-          "allowed": 26,
-          "margin": -7
-        },
         {
           "scored": 25,
           "allowed": 28,
@@ -1692,9 +1687,14 @@
           "scored": 22,
           "allowed": 24,
           "margin": -2
+        },
+        {
+          "scored": 35,
+          "allowed": 14,
+          "margin": 21
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "NE": {
       "elo": 1535.004853934478,
@@ -1743,13 +1743,8 @@
       "lastDate": "2026-12-10"
     },
     "TB": {
-      "elo": 1474.511072117654,
+      "elo": 1461.157696321732,
       "recent": [
-        {
-          "scored": 19,
-          "allowed": 26,
-          "margin": -7
-        },
         {
           "scored": 43,
           "allowed": 13,
@@ -1784,18 +1779,18 @@
           "scored": 33,
           "allowed": 32,
           "margin": 1
+        },
+        {
+          "scored": 20,
+          "allowed": 32,
+          "margin": -12
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "NYG": {
-      "elo": 1460.1777192206594,
+      "elo": 1469.2041257043911,
       "recent": [
-        {
-          "scored": 27,
-          "allowed": 34,
-          "margin": -7
-        },
         {
           "scored": 27,
           "allowed": 21,
@@ -1830,18 +1825,18 @@
           "scored": 10,
           "allowed": 38,
           "margin": -28
+        },
+        {
+          "scored": 21,
+          "allowed": 13,
+          "margin": 8
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "GB": {
-      "elo": 1529.5158478859291,
+      "elo": 1534.6501708229616,
       "recent": [
-        {
-          "scored": 23,
-          "allowed": 13,
-          "margin": 10
-        },
         {
           "scored": 17,
           "allowed": 20,
@@ -1876,9 +1871,14 @@
           "scored": 37,
           "allowed": 40,
           "margin": -3
+        },
+        {
+          "scored": 28,
+          "allowed": 7,
+          "margin": 21
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "OAK": {
       "elo": 1497.1699172157669,
@@ -1886,13 +1886,8 @@
       "lastDate": "2019-12-29"
     },
     "CLE": {
-      "elo": 1481.2441264464198,
+      "elo": 1472.217719962688,
       "recent": [
-        {
-          "scored": 13,
-          "allowed": 10,
-          "margin": 3
-        },
         {
           "scored": 27,
           "allowed": 24,
@@ -1927,18 +1922,18 @@
           "scored": 27,
           "allowed": 13,
           "margin": 14
+        },
+        {
+          "scored": 13,
+          "allowed": 21,
+          "margin": -8
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "PIT": {
-      "elo": 1546.6508709781988,
+      "elo": 1542.883563771424,
       "recent": [
-        {
-          "scored": 26,
-          "allowed": 19,
-          "margin": 7
-        },
         {
           "scored": 16,
           "allowed": 10,
@@ -1973,18 +1968,18 @@
           "scored": 9,
           "allowed": 27,
           "margin": -18
+        },
+        {
+          "scored": 13,
+          "allowed": 13,
+          "margin": 0
         }
       ],
-      "lastDate": "2026-12-14"
+      "lastDate": "2026-12-20"
     },
     "JAX": {
-      "elo": 1558.0713742697758,
+      "elo": 1568.0841649864851,
       "recent": [
-        {
-          "scored": 31,
-          "allowed": 34,
-          "margin": -3
-        },
         {
           "scored": 42,
           "allowed": 7,
@@ -2019,9 +2014,14 @@
           "scored": 27,
           "allowed": 9,
           "margin": 18
+        },
+        {
+          "scored": 16,
+          "allowed": 10,
+          "margin": 6
         }
       ],
-      "lastDate": "2026-12-14"
+      "lastDate": "2026-12-20"
     },
     "SF": {
       "elo": 1623.9628447817263,
@@ -2070,13 +2070,8 @@
       "lastDate": "2026-12-17"
     },
     "DEN": {
-      "elo": 1604.8351032265823,
+      "elo": 1611.1868158146622,
       "recent": [
-        {
-          "scored": 17,
-          "allowed": 14,
-          "margin": 3
-        },
         {
           "scored": 30,
           "allowed": 16,
@@ -2111,18 +2106,18 @@
           "scored": 24,
           "allowed": 22,
           "margin": 2
+        },
+        {
+          "scored": 31,
+          "allowed": 30,
+          "margin": 1
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "MIA": {
-      "elo": 1399.8352427708242,
+      "elo": 1394.7009198337917,
       "recent": [
-        {
-          "scored": 28,
-          "allowed": 25,
-          "margin": 3
-        },
         {
           "scored": 19,
           "allowed": 24,
@@ -2157,9 +2152,14 @@
           "scored": 23,
           "allowed": 29,
           "margin": -6
+        },
+        {
+          "scored": 7,
+          "allowed": 28,
+          "margin": -21
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "SD": {
       "elo": 1498.578448243692,
@@ -2167,13 +2167,8 @@
       "lastDate": "2017-01-01"
     },
     "HOU": {
-      "elo": 1503.5157695270395,
+      "elo": 1493.5029788103302,
       "recent": [
-        {
-          "scored": 34,
-          "allowed": 31,
-          "margin": 3
-        },
         {
           "scored": 21,
           "allowed": 27,
@@ -2208,18 +2203,18 @@
           "scored": 19,
           "allowed": 22,
           "margin": -3
+        },
+        {
+          "scored": 10,
+          "allowed": 16,
+          "margin": -6
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "LA": {
-      "elo": 1543.8580737792004,
+      "elo": 1550.1370136444687,
       "recent": [
-        {
-          "scored": 16,
-          "allowed": 18,
-          "margin": -2
-        },
         {
           "scored": 35,
           "allowed": 21,
@@ -2254,9 +2249,14 @@
           "scored": 12,
           "allowed": 27,
           "margin": -15
+        },
+        {
+          "scored": 30,
+          "allowed": 23,
+          "margin": 7
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     },
     "LAC": {
       "elo": 1443.3231934040161,
@@ -2305,13 +2305,8 @@
       "lastDate": "2026-12-17"
     },
     "LV": {
-      "elo": 1416.9601747288461,
+      "elo": 1410.6084621407663,
       "recent": [
-        {
-          "scored": 30,
-          "allowed": 33,
-          "margin": -3
-        },
         {
           "scored": 21,
           "allowed": 35,
@@ -2346,9 +2341,14 @@
           "scored": 18,
           "allowed": 41,
           "margin": -23
+        },
+        {
+          "scored": 30,
+          "allowed": 31,
+          "margin": -1
         }
       ],
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-20"
     }
   },
   "limitation": "Score-based pregame baseline. Residual probabilities are uncalibrated estimates; historical margin errors are not betting returns. Sharp weights are heuristics, not learned coefficients."
