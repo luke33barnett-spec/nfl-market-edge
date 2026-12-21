@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "capturedAt": "2026-12-21T02:01:10.496Z",
-  "creditsRemaining": 471,
+  "capturedAt": "2026-12-21T20:13:43.096Z",
+  "creditsRemaining": 470,
   "games": [
     {
       "id": "b2759105c27a25289ea1938f290c50fd",
@@ -10,133 +10,133 @@
       "awayTeam": "New England Patriots",
       "kickoff": "2026-12-22T01:15:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-21T02:01:10.496Z",
+      "capturedAt": "2026-12-21T20:13:43.096Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
           "price": -110,
-          "updatedAt": "2026-12-21T02:00:54Z"
+          "updatedAt": "2026-12-21T20:12:56Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -109,
-          "updatedAt": "2026-12-21T02:00:54Z"
+          "updatedAt": "2026-12-21T20:12:56Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
-          "price": -115,
-          "updatedAt": "2026-12-21T02:01:02Z"
+          "price": -110,
+          "updatedAt": "2026-12-21T20:13:14Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New England Patriots",
           "spread": 10.5,
-          "price": -105,
-          "updatedAt": "2026-12-21T02:01:02Z"
+          "price": -110,
+          "updatedAt": "2026-12-21T20:13:14Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
           "price": -110,
-          "updatedAt": "2026-12-21T02:01:07Z"
+          "updatedAt": "2026-12-21T20:13:40Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -110,
-          "updatedAt": "2026-12-21T02:01:07Z"
+          "updatedAt": "2026-12-21T20:13:40Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
-          "price": -115,
-          "updatedAt": "2026-12-21T02:00:46Z"
+          "price": -110,
+          "updatedAt": "2026-12-21T20:12:47Z"
         },
         {
           "bookmaker": "BetOnline.ag",
+          "team": "New England Patriots",
+          "spread": 10.5,
+          "price": -110,
+          "updatedAt": "2026-12-21T20:12:47Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Kansas City Chiefs",
+          "spread": -10.5,
+          "price": -105,
+          "updatedAt": "2026-12-21T20:12:41Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
           "team": "New England Patriots",
           "spread": 10.5,
           "price": -105,
-          "updatedAt": "2026-12-21T02:00:46Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Kansas City Chiefs",
-          "spread": -10.5,
-          "price": -110,
-          "updatedAt": "2026-12-21T02:00:54Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "New England Patriots",
-          "spread": 10.5,
-          "price": 100,
-          "updatedAt": "2026-12-21T02:00:54Z"
+          "updatedAt": "2026-12-21T20:12:41Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Kansas City Chiefs",
           "spread": -10.5,
-          "price": -106,
-          "updatedAt": "2026-12-21T02:00:27Z"
+          "price": -109,
+          "updatedAt": "2026-12-21T20:12:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New England Patriots",
           "spread": 10.5,
-          "price": -115,
-          "updatedAt": "2026-12-21T02:00:27Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Kansas City Chiefs",
-          "spread": -10.5,
-          "price": -110,
-          "updatedAt": "2026-12-21T02:00:54Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "New England Patriots",
-          "spread": 10.5,
-          "price": -108,
-          "updatedAt": "2026-12-21T02:00:54Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "Kansas City Chiefs",
-          "spread": -10.5,
-          "price": -110,
-          "updatedAt": "2026-12-21T02:00:01Z"
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "team": "New England Patriots",
-          "spread": 10.5,
-          "price": -110,
-          "updatedAt": "2026-12-21T02:00:01Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Kansas City Chiefs",
-          "spread": -10.5,
           "price": -112,
-          "updatedAt": "2026-12-21T01:59:16Z"
+          "updatedAt": "2026-12-21T20:12:56Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Kansas City Chiefs",
+          "spread": -10.5,
+          "price": -108,
+          "updatedAt": "2026-12-21T20:12:43Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "New England Patriots",
+          "spread": 10.5,
+          "price": -110,
+          "updatedAt": "2026-12-21T20:12:43Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "Kansas City Chiefs",
+          "spread": -10.5,
+          "price": -110,
+          "updatedAt": "2026-12-21T20:12:55Z"
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "team": "New England Patriots",
+          "spread": 10.5,
+          "price": -110,
+          "updatedAt": "2026-12-21T20:12:55Z"
+        },
+        {
+          "bookmaker": "Bovada",
+          "team": "Kansas City Chiefs",
+          "spread": -10.5,
+          "price": -108,
+          "updatedAt": "2026-12-21T20:11:33Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New England Patriots",
           "spread": 10.5,
-          "price": -108,
-          "updatedAt": "2026-12-21T01:59:16Z"
+          "price": -112,
+          "updatedAt": "2026-12-21T20:11:33Z"
         }
       ],
       "firstQuotes": [
@@ -285,7 +285,7 @@
           "capturedAt": "2026-12-16T20:15:57.013Z"
         }
       ],
-      "predictedHomeMargin": 2.7309579427459987,
+      "predictedHomeMargin": 2.7311329485218323,
       "residuals": [
         -8.011576614691666,
         0.8047451736334672,
@@ -1156,6 +1156,10 @@
         {
           "capturedAt": "2026-12-21T02:01:10.496Z",
           "homeSpread": -10.5
+        },
+        {
+          "capturedAt": "2026-12-21T20:13:43.096Z",
+          "homeSpread": -10.5
         }
       ],
       "split": {
@@ -1163,10 +1167,10 @@
         "team": "Kansas City Chiefs",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-21T01:05:44.332Z",
-        "observedAt": "2026-12-21T02:01:10.496Z",
-        "ticketsPct": 53.38,
-        "moneyPct": 61.79,
+        "capturedAt": "2026-12-21T19:05:44.791Z",
+        "observedAt": "2026-12-21T20:13:43.096Z",
+        "ticketsPct": 59.07,
+        "moneyPct": 72.79,
         "market": "spreads",
         "sourceEventId": "sr:match:71516172"
       }
@@ -1187,10 +1191,10 @@
   "sbdStatus": {
     "enabled": true,
     "status": "ok",
-    "matched": 7,
-    "unmatched": 3,
-    "invalid": 7,
-    "observedAt": "2026-12-21T02:01:10.496Z"
+    "matched": 16,
+    "unmatched": 0,
+    "invalid": 1,
+    "observedAt": "2026-12-21T20:13:43.096Z"
   },
   "notice": "Odds collected from The Odds API. Sharp action is inferred, not identified. Public splits are optional and specific to their source; SBD figures are aggregate percentages. Model probabilities are experimental."
 }
