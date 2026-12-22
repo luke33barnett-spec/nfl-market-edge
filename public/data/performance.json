@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-22T03:55:01.500Z",
-  "trainingGames": 3374,
+  "trainedAt": "2026-12-22T17:57:39.796Z",
+  "trainingGames": 3375,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5551987454079463
+      "value": 0.5544207717134323
     },
     {
       "name": "Elo difference",
-      "value": 4.845544113543468
+      "value": 4.8460610655363
     },
     {
       "name": "recent margin difference",
-      "value": 1.0829450431737953
+      "value": 1.0820192355562908
     },
     {
       "name": "offense difference",
-      "value": 1.1670870143837924
+      "value": 1.1679671504914588
     },
     {
       "name": "defense difference",
-      "value": -0.08414197121066562
+      "value": -0.08594791493582156
     },
     {
       "name": "rest advantage",
-      "value": 1.0932582708644973
+      "value": 1.0985964148896465
     }
   ],
   "source": "nflverse regular-season game results",
@@ -543,6 +543,20 @@
       "modelVersion": "ridge-v1",
       "status": "win",
       "profit": 1.05
+    },
+    {
+      "eventId": "ca8982dccb6c3ae01525800317287f02",
+      "homeTeam": "Indianapolis Colts",
+      "awayTeam": "Cincinnati Bengals",
+      "kickoff": "2026-12-26T21:30:00Z",
+      "team": "Indianapolis Colts",
+      "spread": 7,
+      "price": -107,
+      "coverProbability": 0.5723039215686274,
+      "capturedAt": "2026-12-22T17:57:40.373Z",
+      "modelVersion": "ridge-v1",
+      "status": "pending",
+      "profit": null
     }
   ]
 }

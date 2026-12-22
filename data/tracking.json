@@ -488,5 +488,19 @@
     "modelVersion": "ridge-v1",
     "status": "win",
     "profit": 1.05
+  },
+  {
+    "eventId": "ca8982dccb6c3ae01525800317287f02",
+    "homeTeam": "Indianapolis Colts",
+    "awayTeam": "Cincinnati Bengals",
+    "kickoff": "2026-12-26T21:30:00Z",
+    "team": "Indianapolis Colts",
+    "spread": 7,
+    "price": -107,
+    "coverProbability": 0.5723039215686274,
+    "capturedAt": "2026-12-22T17:57:40.373Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
   }
 ]

@@ -33066,6 +33066,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": 7
       }
     ]
   },
@@ -33247,6 +33251,10 @@
       },
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
+        "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
         "homeSpread": -3.5
       }
     ]
@@ -33430,6 +33438,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -33612,6 +33624,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": -3.5
       }
     ]
   },
@@ -33790,6 +33806,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": 7
       }
     ]
   },
@@ -33922,6 +33942,22 @@
         "price": -112,
         "updatedAt": "2026-12-21T20:12:43Z",
         "capturedAt": "2026-12-21T20:13:43.096Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Minnesota Vikings",
+        "spread": -7,
+        "price": -108,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Washington Commanders",
+        "spread": 7,
+        "price": -112,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
       }
     ],
     "observations": [
@@ -33947,6 +33983,10 @@
       },
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
+        "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
         "homeSpread": -7
       }
     ]
@@ -34118,6 +34158,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -34287,6 +34331,10 @@
       },
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
         "homeSpread": 3
       }
     ]
@@ -34458,6 +34506,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -34627,6 +34679,10 @@
       },
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
         "homeSpread": 3
       }
     ]
@@ -34798,6 +34854,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -34968,6 +35028,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -35100,6 +35164,22 @@
         "price": -108,
         "updatedAt": "2026-12-21T02:00:54Z",
         "capturedAt": "2026-12-21T02:01:10.496Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "New England Patriots",
+        "spread": 1.5,
+        "price": -105,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "New York Jets",
+        "spread": -1.5,
+        "price": -115,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
       }
     ],
     "observations": [
@@ -35118,6 +35198,10 @@
       {
         "capturedAt": "2026-12-21T20:13:43.096Z",
         "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": -1.5
       }
     ]
   },
@@ -35250,6 +35334,22 @@
         "price": -120,
         "updatedAt": "2026-12-21T20:13:14Z",
         "capturedAt": "2026-12-21T20:13:43.096Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Kansas City Chiefs",
+        "spread": 3,
+        "price": -105,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "San Francisco 49ers",
+        "spread": -3,
+        "price": -115,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
       }
     ],
     "observations": [
@@ -35268,6 +35368,10 @@
       {
         "capturedAt": "2026-12-21T20:13:43.096Z",
         "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -35438,6 +35542,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -35570,6 +35678,22 @@
         "price": -110,
         "updatedAt": "2026-12-21T20:12:55Z",
         "capturedAt": "2026-12-21T20:13:43.096Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Detroit Lions",
+        "spread": -5,
+        "price": -110,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "New York Giants",
+        "spread": 5,
+        "price": -110,
+        "updatedAt": "2026-12-22T17:57:39Z",
+        "capturedAt": "2026-12-22T17:57:40.373Z"
       }
     ],
     "observations": [
@@ -35580,6 +35704,10 @@
       {
         "capturedAt": "2026-12-22T03:55:02.573Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-22T17:57:40.373Z",
+        "homeSpread": -5.5
       }
     ]
   }
