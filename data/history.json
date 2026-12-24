@@ -33082,6 +33082,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 6.5
       }
     ]
   },
@@ -33279,6 +33283,10 @@
       },
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
+        "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
         "homeSpread": -3.5
       }
     ]
@@ -33478,6 +33486,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -33676,6 +33688,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": -3.5
       }
     ]
   },
@@ -33870,6 +33886,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 7.5
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 7.5
       }
     ]
   },
@@ -34060,6 +34080,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": -7
       }
     ]
   },
@@ -34245,6 +34269,10 @@
       },
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
+        "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
         "homeSpread": -6.5
       }
     ]
@@ -34432,6 +34460,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -34617,6 +34649,10 @@
       },
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
         "homeSpread": -3
       }
     ]
@@ -34804,6 +34840,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -34989,6 +35029,10 @@
       },
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
         "homeSpread": -3
       }
     ]
@@ -35176,6 +35220,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -35358,6 +35406,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -35539,6 +35591,10 @@
       },
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
         "homeSpread": 3
       }
     ]
@@ -35726,6 +35782,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": 3.5
       }
     ]
   },
@@ -35900,6 +35960,10 @@
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -36000,11 +36064,31 @@
         "price": -105,
         "updatedAt": "2026-12-24T03:12:45Z",
         "capturedAt": "2026-12-24T03:13:39.633Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Baltimore Ravens",
+        "spread": 7,
+        "price": -110,
+        "updatedAt": "2026-12-24T17:41:02Z",
+        "capturedAt": "2026-12-24T17:42:23.881Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Cincinnati Bengals",
+        "spread": -7,
+        "price": -110,
+        "updatedAt": "2026-12-24T17:41:02Z",
+        "capturedAt": "2026-12-24T17:42:23.881Z"
       }
     ],
     "observations": [
       {
         "capturedAt": "2026-12-24T03:13:39.633Z",
+        "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-24T17:42:23.881Z",
         "homeSpread": -7
       }
     ]
