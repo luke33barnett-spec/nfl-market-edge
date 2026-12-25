@@ -502,5 +502,19 @@
     "modelVersion": "ridge-v1",
     "status": "pending",
     "profit": null
+  },
+  {
+    "eventId": "bd13d00f06ad222b0a1b6ea4d0add763",
+    "homeTeam": "Atlanta Falcons",
+    "awayTeam": "Tampa Bay Buccaneers",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "team": "Atlanta Falcons",
+    "spread": 3,
+    "price": -114,
+    "coverProbability": 0.5306372549019608,
+    "capturedAt": "2026-12-25T03:03:03.725Z",
+    "modelVersion": "ridge-v1",
+    "status": "pending",
+    "profit": null
   }
 ]
