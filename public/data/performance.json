@@ -1,7 +1,7 @@
 {
   "version": "ridge-v1",
-  "trainedAt": "2026-12-26T02:57:57.300Z",
-  "trainingGames": 3378,
+  "trainedAt": "2026-12-26T16:50:54.077Z",
+  "trainingGames": 3379,
   "evaluations": [
     {
       "season": 2023,
@@ -29,27 +29,27 @@
   "coefficients": [
     {
       "name": "home field",
-      "value": 0.5520856238597684
+      "value": 0.5526797745506111
     },
     {
       "name": "Elo difference",
-      "value": 4.844976862768307
+      "value": 4.84544808011916
     },
     {
       "name": "recent margin difference",
-      "value": 1.0832156724307924
+      "value": 1.0832400754450673
     },
     {
       "name": "offense difference",
-      "value": 1.167209397324788
+      "value": 1.1669486867537497
     },
     {
       "name": "defense difference",
-      "value": -0.0839937248946223
+      "value": -0.08370861130923392
     },
     {
       "name": "rest advantage",
-      "value": 1.0976283344189492
+      "value": 1.0987410741435233
     }
   ],
   "source": "nflverse regular-season game results",
