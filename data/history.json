@@ -33922,6 +33922,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": 8.5
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 9
       }
     ]
   },
@@ -34124,6 +34128,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": -7
       }
     ]
   },
@@ -34321,6 +34329,10 @@
       },
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
+        "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
         "homeSpread": -6.5
       }
     ]
@@ -34520,6 +34532,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -34717,6 +34733,10 @@
       },
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
         "homeSpread": -3
       }
     ]
@@ -34916,6 +34936,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -35113,6 +35137,10 @@
       },
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
         "homeSpread": -3
       }
     ]
@@ -35312,6 +35340,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -35506,6 +35538,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": -3
       }
     ]
   },
@@ -35700,6 +35736,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -35898,6 +35938,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -36084,6 +36128,10 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -36218,6 +36266,254 @@
       {
         "capturedAt": "2026-12-25T17:42:55.755Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": -7
+      }
+    ]
+  },
+  "c96a3e9e40569b4ed5a546dff131c61d": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Jacksonville Jaguars",
+        "spread": -7.5,
+        "price": -114,
+        "updatedAt": "2026-12-26T02:57:54Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Washington Commanders",
+        "spread": 7.5,
+        "price": -105,
+        "updatedAt": "2026-12-26T02:57:54Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Jacksonville Jaguars",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:30Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Washington Commanders",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:30Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Jacksonville Jaguars",
+        "spread": -7.5,
+        "price": -115,
+        "updatedAt": "2026-12-26T02:57:40Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Washington Commanders",
+        "spread": 7.5,
+        "price": -105,
+        "updatedAt": "2026-12-26T02:57:40Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Jacksonville Jaguars",
+        "spread": -8,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:56:58Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Washington Commanders",
+        "spread": 8,
+        "price": 100,
+        "updatedAt": "2026-12-26T02:56:58Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Jacksonville Jaguars",
+        "spread": -8,
+        "price": -115,
+        "updatedAt": "2026-12-26T02:57:52Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Washington Commanders",
+        "spread": 8,
+        "price": -105,
+        "updatedAt": "2026-12-26T02:57:52Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Jacksonville Jaguars",
+        "spread": -7.5,
+        "price": -114,
+        "updatedAt": "2026-12-26T02:57:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Washington Commanders",
+        "spread": 7.5,
+        "price": -107,
+        "updatedAt": "2026-12-26T02:57:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Jacksonville Jaguars",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:56:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Washington Commanders",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:56:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": -7.5
+      }
+    ]
+  },
+  "67d842cb73300ef923959105698b63bb": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Kansas City Chiefs",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:54Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "Los Angeles Chargers",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:54Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Kansas City Chiefs",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:30Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetUS",
+        "team": "Los Angeles Chargers",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:30Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Kansas City Chiefs",
+        "spread": -8.5,
+        "price": -104,
+        "updatedAt": "2026-12-26T02:57:40Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Los Angeles Chargers",
+        "spread": 8.5,
+        "price": -116,
+        "updatedAt": "2026-12-26T02:57:40Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Kansas City Chiefs",
+        "spread": -7.5,
+        "price": -116,
+        "updatedAt": "2026-12-26T02:56:58Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "LowVig.ag",
+        "team": "Los Angeles Chargers",
+        "spread": 7.5,
+        "price": 105,
+        "updatedAt": "2026-12-26T02:56:58Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Kansas City Chiefs",
+        "spread": -7.5,
+        "price": -120,
+        "updatedAt": "2026-12-26T02:57:52Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetOnline.ag",
+        "team": "Los Angeles Chargers",
+        "spread": 7.5,
+        "price": 100,
+        "updatedAt": "2026-12-26T02:57:52Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Kansas City Chiefs",
+        "spread": -8,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Los Angeles Chargers",
+        "spread": 8,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:57:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Kansas City Chiefs",
+        "spread": -7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:56:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Los Angeles Chargers",
+        "spread": 7.5,
+        "price": -110,
+        "updatedAt": "2026-12-26T02:56:47Z",
+        "capturedAt": "2026-12-26T02:57:58.160Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-26T02:57:58.160Z",
+        "homeSpread": 7.5
       }
     ]
   }
