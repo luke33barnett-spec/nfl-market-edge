@@ -34350,6 +34350,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -7.5
       }
     ]
   },
@@ -34560,6 +34564,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -34769,6 +34777,10 @@
       },
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": -3
       }
     ]
@@ -34980,6 +34992,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -35189,6 +35205,10 @@
       },
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": -3
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": -3
       }
     ]
@@ -35400,6 +35420,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 4.5
       }
     ]
   },
@@ -35606,6 +35630,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -35811,6 +35839,10 @@
       },
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": 2.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": 2.5
       }
     ]
@@ -36022,6 +36054,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -36220,6 +36256,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -6
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -6
       }
     ]
   },
@@ -36366,6 +36406,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -7
       }
     ]
   },
@@ -36491,6 +36535,10 @@
       },
       {
         "capturedAt": "2026-12-26T16:50:55.075Z",
+        "homeSpread": -7.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": -7.5
       }
     ]
@@ -36622,6 +36670,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 7.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 8
       }
     ]
   },
@@ -36728,6 +36780,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -1
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -1.5
       }
     ]
   },
@@ -36801,6 +36857,10 @@
     "observations": [
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": 16.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": 16.5
       }
     ]
@@ -36876,6 +36936,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 3.5
       }
     ]
   },
@@ -36933,6 +36997,10 @@
     "observations": [
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": -6.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": -6.5
       }
     ]
@@ -37056,6 +37124,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -2.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -2.5
       }
     ]
   },
@@ -37108,12 +37180,32 @@
         "price": -112,
         "updatedAt": "2026-12-27T02:32:31Z",
         "capturedAt": "2026-12-27T02:32:46.721Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Los Angeles Rams",
+        "spread": -4,
+        "price": -110,
+        "updatedAt": "2026-12-27T17:21:04Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      },
+      {
+        "bookmaker": "MyBookie.ag",
+        "team": "Tampa Bay Buccaneers",
+        "spread": 4,
+        "price": -110,
+        "updatedAt": "2026-12-27T17:21:04Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
       }
     ],
     "observations": [
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -37236,6 +37328,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 1.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 2.5
       }
     ]
   },
@@ -37358,6 +37454,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 3.5
       }
     ]
   },
@@ -37448,6 +37548,10 @@
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
         "homeSpread": -16.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": -16.5
       }
     ]
   },
@@ -37521,6 +37625,10 @@
     "observations": [
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": -3.5
       }
     ]
@@ -37611,6 +37719,68 @@
     "observations": [
       {
         "capturedAt": "2026-12-27T02:32:46.721Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
+        "homeSpread": 3
+      }
+    ]
+  },
+  "bfe51fa0034c9d22a69ffd80e2d717f5": {
+    "firstQuotes": [
+      {
+        "bookmaker": "DraftKings",
+        "team": "Minnesota Vikings",
+        "spread": -3,
+        "price": -114,
+        "updatedAt": "2026-12-27T17:21:56Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      },
+      {
+        "bookmaker": "DraftKings",
+        "team": "New York Jets",
+        "spread": 3,
+        "price": -105,
+        "updatedAt": "2026-12-27T17:21:56Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "Minnesota Vikings",
+        "spread": -3,
+        "price": -115,
+        "updatedAt": "2026-12-27T17:22:07Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      },
+      {
+        "bookmaker": "FanDuel",
+        "team": "New York Jets",
+        "spread": 3,
+        "price": -105,
+        "updatedAt": "2026-12-27T17:22:07Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "Minnesota Vikings",
+        "spread": -3,
+        "price": -117,
+        "updatedAt": "2026-12-27T17:21:50Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      },
+      {
+        "bookmaker": "BetRivers",
+        "team": "New York Jets",
+        "spread": 3,
+        "price": -105,
+        "updatedAt": "2026-12-27T17:21:50Z",
+        "capturedAt": "2026-12-27T17:22:20.906Z"
+      }
+    ],
+    "observations": [
+      {
+        "capturedAt": "2026-12-27T17:22:20.906Z",
         "homeSpread": 3
       }
     ]
