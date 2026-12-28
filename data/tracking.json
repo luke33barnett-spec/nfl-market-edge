@@ -514,7 +514,7 @@
     "coverProbability": 0.5306372549019608,
     "capturedAt": "2026-12-25T03:03:03.725Z",
     "modelVersion": "ridge-v1",
-    "status": "pending",
-    "profit": null
+    "status": "loss",
+    "profit": -1
   }
 ]

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "capturedAt": "2026-12-28T02:50:55.338Z",
-  "creditsRemaining": 457,
+  "capturedAt": "2026-12-28T21:28:54.904Z",
+  "creditsRemaining": 456,
   "games": [
     {
       "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -10,133 +10,133 @@
       "awayTeam": "New York Giants",
       "kickoff": "2026-12-29T01:15:00Z",
       "mode": "live",
-      "capturedAt": "2026-12-28T02:50:55.338Z",
+      "capturedAt": "2026-12-28T21:28:54.904Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -114,
-          "updatedAt": "2026-12-28T02:50:51Z"
+          "spread": -7,
+          "price": -113,
+          "updatedAt": "2026-12-28T21:28:20Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New York Giants",
-          "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2026-12-28T02:50:51Z"
+          "spread": 7,
+          "price": -106,
+          "updatedAt": "2026-12-28T21:28:20Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -112,
-          "updatedAt": "2026-12-28T02:50:45Z"
+          "spread": -7,
+          "price": -105,
+          "updatedAt": "2026-12-28T21:28:40Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New York Giants",
-          "spread": 6.5,
+          "spread": 7,
+          "price": -115,
+          "updatedAt": "2026-12-28T21:28:40Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "Detroit Lions",
+          "spread": -7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:52Z"
+        },
+        {
+          "bookmaker": "BetUS",
+          "team": "New York Giants",
+          "spread": 7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:52Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "Detroit Lions",
+          "spread": -7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:52Z"
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "team": "New York Giants",
+          "spread": 7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:52Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Detroit Lions",
+          "spread": -7,
+          "price": -103,
+          "updatedAt": "2026-12-28T21:28:53Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "New York Giants",
+          "spread": 7,
+          "price": -107,
+          "updatedAt": "2026-12-28T21:28:53Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Detroit Lions",
+          "spread": -7,
+          "price": -104,
+          "updatedAt": "2026-12-28T21:28:39Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "New York Giants",
+          "spread": 7,
+          "price": -118,
+          "updatedAt": "2026-12-28T21:28:39Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Detroit Lions",
+          "spread": -7,
           "price": -108,
-          "updatedAt": "2026-12-28T02:50:45Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -115,
-          "updatedAt": "2026-12-28T02:50:19Z"
-        },
-        {
-          "bookmaker": "BetUS",
-          "team": "New York Giants",
-          "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2026-12-28T02:50:19Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -115,
-          "updatedAt": "2026-12-28T02:50:33Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "New York Giants",
-          "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2026-12-28T02:50:33Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -110,
-          "updatedAt": "2026-12-28T02:50:34Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "New York Giants",
-          "spread": 6.5,
-          "price": 100,
-          "updatedAt": "2026-12-28T02:50:34Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -110,
-          "updatedAt": "2026-12-28T02:50:25Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "New York Giants",
-          "spread": 6.5,
-          "price": -110,
-          "updatedAt": "2026-12-28T02:50:25Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -112,
-          "updatedAt": "2026-12-28T02:50:13Z"
+          "updatedAt": "2026-12-28T21:28:19Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New York Giants",
-          "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2026-12-28T02:50:13Z"
+          "spread": 7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:19Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Detroit Lions",
-          "spread": -6.5,
+          "spread": -7,
           "price": -110,
-          "updatedAt": "2026-12-28T02:48:55Z"
+          "updatedAt": "2026-12-28T21:27:19Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New York Giants",
-          "spread": 6.5,
+          "spread": 7,
           "price": -110,
-          "updatedAt": "2026-12-28T02:48:55Z"
+          "updatedAt": "2026-12-28T21:27:19Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Detroit Lions",
-          "spread": -6.5,
-          "price": -115,
-          "updatedAt": "2026-12-28T02:49:13Z"
+          "spread": -7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:25Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New York Giants",
-          "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2026-12-28T02:49:13Z"
+          "spread": 7,
+          "price": -110,
+          "updatedAt": "2026-12-28T21:28:25Z"
         }
       ],
       "firstQuotes": [
@@ -285,7 +285,7 @@
           "capturedAt": "2026-12-22T17:57:40.373Z"
         }
       ],
-      "predictedHomeMargin": 9.488644142519313,
+      "predictedHomeMargin": 9.489389954938424,
       "residuals": [
         -8.011576614691666,
         0.8047451736334672,
@@ -1160,6 +1160,10 @@
         {
           "capturedAt": "2026-12-28T02:50:55.338Z",
           "homeSpread": -6.5
+        },
+        {
+          "capturedAt": "2026-12-28T21:28:54.904Z",
+          "homeSpread": -7
         }
       ],
       "split": {
@@ -1167,10 +1171,10 @@
         "team": "Detroit Lions",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2026-12-28T01:05:44.357Z",
-        "observedAt": "2026-12-28T02:50:55.338Z",
-        "ticketsPct": 62.05,
-        "moneyPct": 68.43,
+        "capturedAt": "2026-12-28T21:05:43.976Z",
+        "observedAt": "2026-12-28T21:28:54.904Z",
+        "ticketsPct": 68.01,
+        "moneyPct": 67.57,
         "market": "spreads",
         "sourceEventId": "sr:match:71516196"
       }
@@ -1191,10 +1195,10 @@
   "sbdStatus": {
     "enabled": true,
     "status": "ok",
-    "matched": 7,
-    "unmatched": 3,
-    "invalid": 7,
-    "observedAt": "2026-12-28T02:50:55.338Z"
+    "matched": 16,
+    "unmatched": 1,
+    "invalid": 0,
+    "observedAt": "2026-12-28T21:28:54.904Z"
   },
   "notice": "Odds collected from The Odds API. Sharp action is inferred, not identified. Public splits are optional and specific to their source; SBD figures are aggregate percentages. Model probabilities are experimental."
 }
