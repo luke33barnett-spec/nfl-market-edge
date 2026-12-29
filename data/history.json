@@ -36458,6 +36458,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": -8
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": -8.5
       }
     ]
   },
@@ -36590,6 +36594,22 @@
         "price": -112,
         "updatedAt": "2026-12-28T21:28:19Z",
         "capturedAt": "2026-12-28T21:28:54.904Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Jacksonville Jaguars",
+        "spread": -6.5,
+        "price": -112,
+        "updatedAt": "2026-12-29T04:36:33Z",
+        "capturedAt": "2026-12-29T04:38:30.706Z"
+      },
+      {
+        "bookmaker": "Bovada",
+        "team": "Washington Commanders",
+        "spread": 6.5,
+        "price": -108,
+        "updatedAt": "2026-12-29T04:36:33Z",
+        "capturedAt": "2026-12-29T04:38:30.706Z"
       }
     ],
     "observations": [
@@ -36607,6 +36627,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": -7
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": -7
       }
     ]
@@ -36782,6 +36806,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": 7
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": 7
       }
     ]
   },
@@ -36947,6 +36975,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": 3
       }
     ]
@@ -37114,6 +37146,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": 16
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": 17
       }
     ]
   },
@@ -37280,6 +37316,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": 3.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -37445,6 +37485,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": -4.5
       }
     ]
@@ -37758,6 +37802,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": 4
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": 4
       }
     ]
   },
@@ -37923,6 +37971,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": 1.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": 1.5
       }
     ]
@@ -38090,6 +38142,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": 6
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": 5.5
       }
     ]
   },
@@ -38256,6 +38312,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": -17.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": -17
       }
     ]
   },
@@ -38405,6 +38465,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": -4.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": -4.5
       }
     ]
@@ -38572,6 +38636,10 @@
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
         "homeSpread": 3
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
+        "homeSpread": 3
       }
     ]
   },
@@ -38717,6 +38785,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": 4.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": 4.5
       }
     ]
@@ -38875,6 +38947,10 @@
       },
       {
         "capturedAt": "2026-12-28T21:28:54.904Z",
+        "homeSpread": -3.5
+      },
+      {
+        "capturedAt": "2026-12-29T04:38:30.706Z",
         "homeSpread": -3.5
       }
     ]
