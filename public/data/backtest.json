@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:42:02.283Z",
+  "generatedAt": "2026-12-31T18:42:36.920Z",
   "experiment": {
     "id": "margin-gap-v1",
     "description": "One side per game, selected by a pregame margin model versus the historical recorded spread.",
