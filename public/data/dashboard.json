@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "capturedAt": "2027-01-01T03:47:31.281Z",
-  "creditsRemaining": 499,
+  "capturedAt": "2027-01-01T18:51:09.423Z",
+  "creditsRemaining": 498,
   "games": [
     {
       "id": "c96a3e9e40569b4ed5a546dff131c61d",
@@ -10,133 +10,133 @@
       "awayTeam": "Washington Commanders",
       "kickoff": "2027-01-02T21:31:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Jacksonville Jaguars",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Washington Commanders",
           "spread": 6.5,
           "price": -109,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Jacksonville Jaguars",
           "spread": -7,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Washington Commanders",
           "spread": 7,
           "price": -115,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Jacksonville Jaguars",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Washington Commanders",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Jacksonville Jaguars",
           "spread": -7,
-          "price": 104,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "price": 105,
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
-          "team": "Washington Commanders",
-          "spread": 7,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:46:57Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "team": "Jacksonville Jaguars",
-          "spread": -7,
-          "price": -104,
-          "updatedAt": "2027-01-01T03:47:02Z"
-        },
-        {
-          "bookmaker": "BetOnline.ag",
           "team": "Washington Commanders",
           "spread": 7,
           "price": -116,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
-          "bookmaker": "BetRivers",
+          "bookmaker": "BetOnline.ag",
           "team": "Jacksonville Jaguars",
           "spread": -7,
-          "price": -113,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -103,
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
-          "bookmaker": "BetRivers",
+          "bookmaker": "BetOnline.ag",
           "team": "Washington Commanders",
           "spread": 7,
           "price": -117,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Jacksonville Jaguars",
+          "spread": -6.5,
+          "price": -121,
+          "updatedAt": "2027-01-01T18:50:21Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Washington Commanders",
+          "spread": 6.5,
+          "price": -109,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Jacksonville Jaguars",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Washington Commanders",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Jacksonville Jaguars",
           "spread": -6.5,
-          "price": -112,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Washington Commanders",
           "spread": 6.5,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -108,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Jacksonville Jaguars",
           "spread": -6.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Washington Commanders",
           "spread": 6.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -331,6 +331,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": -6.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": -6.5
         }
       ],
       "split": {
@@ -338,10 +342,10 @@
         "team": "Jacksonville Jaguars",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:44.499Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 58.54,
-        "moneyPct": 51,
+        "capturedAt": "2027-01-01T18:05:46.900Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 56.87,
+        "moneyPct": 48.28,
         "market": "spreads",
         "sourceEventId": "sr:match:71516230"
       }
@@ -352,133 +356,133 @@
       "awayTeam": "Kansas City Chiefs",
       "kickoff": "2027-01-03T01:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
           "price": -103,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
           "price": -117,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:45:11Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:45:11Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
-          "price": 100,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "price": 104,
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
-          "price": -112,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -107,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
-          "price": -109,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -114,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
-          "price": 100,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
-          "price": -120,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Kansas City Chiefs",
           "spread": -7.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Los Angeles Chargers",
           "spread": 7.5,
-          "price": -112,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Kansas City Chiefs",
-          "spread": -7,
-          "price": -117,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "spread": -7.5,
+          "price": -105,
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Los Angeles Chargers",
-          "spread": 7,
-          "price": -103,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "spread": 7.5,
+          "price": -115,
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -681,6 +685,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 7.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 7.5
         }
       ],
       "split": {
@@ -688,10 +696,10 @@
         "team": "Los Angeles Chargers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:46.043Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 17.57,
-        "moneyPct": 23.9,
+        "capturedAt": "2027-01-01T18:05:46.854Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 17.26,
+        "moneyPct": 22.07,
         "market": "spreads",
         "sourceEventId": "sr:match:71516232"
       }
@@ -702,133 +710,133 @@
       "awayTeam": "New Orleans Saints",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Atlanta Falcons",
           "spread": 2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New Orleans Saints",
           "spread": -2.5,
           "price": -104,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Atlanta Falcons",
           "spread": 2.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New Orleans Saints",
           "spread": -2.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Atlanta Falcons",
           "spread": 1,
           "price": 100,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New Orleans Saints",
           "spread": -1,
           "price": -120,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Atlanta Falcons",
           "spread": 1,
           "price": 106,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New Orleans Saints",
           "spread": -1,
           "price": -117,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Atlanta Falcons",
           "spread": 2,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New Orleans Saints",
           "spread": -2,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Atlanta Falcons",
           "spread": 2.5,
           "price": -106,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New Orleans Saints",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Atlanta Falcons",
           "spread": 2,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New Orleans Saints",
           "spread": -2,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Atlanta Falcons",
-          "spread": 2,
+          "spread": 2.5,
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:43Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "New Orleans Saints",
+          "spread": -2.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "New Orleans Saints",
-          "spread": -2,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Atlanta Falcons",
           "spread": 2,
           "price": -110,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New Orleans Saints",
           "spread": -2,
           "price": -110,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -1023,6 +1031,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 2
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 2
         }
       ],
       "split": {
@@ -1030,10 +1042,10 @@
         "team": "Atlanta Falcons",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:44.013Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 36.27,
-        "moneyPct": 37.79,
+        "capturedAt": "2027-01-01T18:05:44.342Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 37.31,
+        "moneyPct": 38.02,
         "market": "spreads",
         "sourceEventId": "sr:match:71516208"
       }
@@ -1044,133 +1056,133 @@
       "awayTeam": "Buffalo Bills",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Buffalo Bills",
           "spread": -16.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Miami Dolphins",
           "spread": 16.5,
           "price": -114,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Buffalo Bills",
           "spread": -16.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Miami Dolphins",
           "spread": 16.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Buffalo Bills",
           "spread": -16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Miami Dolphins",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Buffalo Bills",
           "spread": -16,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Miami Dolphins",
           "spread": 16,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Buffalo Bills",
           "spread": -16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Miami Dolphins",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Buffalo Bills",
           "spread": -16.5,
-          "price": -114,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Miami Dolphins",
           "spread": 16.5,
-          "price": -107,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Buffalo Bills",
           "spread": -16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Miami Dolphins",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Buffalo Bills",
           "spread": -16.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Miami Dolphins",
           "spread": 16.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Buffalo Bills",
           "spread": -16.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Miami Dolphins",
           "spread": 16.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -1365,6 +1377,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 16.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 16.5
         }
       ],
       "split": {
@@ -1372,10 +1388,10 @@
         "team": "Miami Dolphins",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T02:05:44.689Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 26.99,
-        "moneyPct": 23.94,
+        "capturedAt": "2027-01-01T18:05:46.869Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 27.73,
+        "moneyPct": 25.94,
         "market": "spreads",
         "sourceEventId": "sr:match:71516216"
       }
@@ -1386,133 +1402,133 @@
       "awayTeam": "Seattle Seahawks",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Seattle Seahawks",
           "spread": -3.5,
           "price": -111,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Carolina Panthers",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Seattle Seahawks",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Carolina Panthers",
           "spread": 3.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Seattle Seahawks",
           "spread": -3.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Carolina Panthers",
           "spread": 4,
           "price": -112,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Seattle Seahawks",
           "spread": -4,
           "price": 101,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Carolina Panthers",
           "spread": 4,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Seattle Seahawks",
           "spread": -4,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Carolina Panthers",
           "spread": 3.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Seattle Seahawks",
           "spread": -3.5,
           "price": -113,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Carolina Panthers",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Seattle Seahawks",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
+          "team": "Carolina Panthers",
+          "spread": 4,
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:43Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Seattle Seahawks",
+          "spread": -4,
+          "price": -108,
+          "updatedAt": "2027-01-01T18:50:43Z"
+        },
+        {
+          "bookmaker": "Bovada",
           "team": "Carolina Panthers",
           "spread": 4,
           "price": -112,
-          "updatedAt": "2027-01-01T03:46:45Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Seattle Seahawks",
-          "spread": -4,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:46:45Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Carolina Panthers",
-          "spread": 4,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Seattle Seahawks",
           "spread": -4,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "price": -108,
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -1707,6 +1723,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 4
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 4
         }
       ],
       "split": {
@@ -1714,10 +1734,10 @@
         "team": "Carolina Panthers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:44.699Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 60.25,
-        "moneyPct": 50.71,
+        "capturedAt": "2027-01-01T18:05:46.814Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 60.62,
+        "moneyPct": 49.89,
         "market": "spreads",
         "sourceEventId": "sr:match:71516210"
       }
@@ -1728,133 +1748,133 @@
       "awayTeam": "Indianapolis Colts",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Cleveland Browns",
           "spread": -6.5,
           "price": -109,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Indianapolis Colts",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Cleveland Browns",
           "spread": -6.5,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Indianapolis Colts",
           "spread": 6.5,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Cleveland Browns",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Indianapolis Colts",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Cleveland Browns",
           "spread": -6.5,
           "price": -106,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Indianapolis Colts",
           "spread": 6.5,
           "price": -104,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Cleveland Browns",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Indianapolis Colts",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Cleveland Browns",
           "spread": -6.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -109,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Indianapolis Colts",
           "spread": 6.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "price": -112,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Cleveland Browns",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Indianapolis Colts",
           "spread": 6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Cleveland Browns",
           "spread": -6.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Indianapolis Colts",
           "spread": 6.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Cleveland Browns",
-          "spread": -7,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "spread": -6.5,
+          "price": -115,
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Indianapolis Colts",
-          "spread": 7,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "spread": 6.5,
+          "price": -105,
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -2049,6 +2069,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": -6.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": -6.5
         }
       ],
       "split": {
@@ -2056,10 +2080,10 @@
         "team": "Cleveland Browns",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T02:05:44.440Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 73.03,
-        "moneyPct": 78.7,
+        "capturedAt": "2027-01-01T18:05:44.448Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 72.01,
+        "moneyPct": 77.05,
         "market": "spreads",
         "sourceEventId": "sr:match:71516212"
       }
@@ -2070,133 +2094,133 @@
       "awayTeam": "New York Giants",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Dallas Cowboys",
           "spread": -3,
-          "price": -106,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "price": -103,
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New York Giants",
           "spread": 3,
-          "price": -113,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "price": -116,
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Dallas Cowboys",
           "spread": -2.5,
-          "price": -124,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -120,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New York Giants",
           "spread": 2.5,
-          "price": 104,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": 100,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Dallas Cowboys",
           "spread": -3,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "price": 100,
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New York Giants",
           "spread": 3,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "price": -120,
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Dallas Cowboys",
           "spread": -3,
-          "price": -102,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "price": 100,
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
+          "team": "New York Giants",
+          "spread": 3,
+          "price": -120,
+          "updatedAt": "2027-01-01T18:50:56Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "Dallas Cowboys",
+          "spread": -3,
+          "price": 105,
+          "updatedAt": "2027-01-01T18:50:59Z"
+        },
+        {
+          "bookmaker": "LowVig.ag",
+          "team": "New York Giants",
+          "spread": 3,
+          "price": -116,
+          "updatedAt": "2027-01-01T18:50:59Z"
+        },
+        {
+          "bookmaker": "BetRivers",
+          "team": "Dallas Cowboys",
+          "spread": -3,
+          "price": -112,
+          "updatedAt": "2027-01-01T18:50:21Z"
+        },
+        {
+          "bookmaker": "BetRivers",
           "team": "New York Giants",
           "spread": 3,
           "price": -118,
-          "updatedAt": "2027-01-01T03:47:02Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "Dallas Cowboys",
-          "spread": -3,
-          "price": 103,
-          "updatedAt": "2027-01-01T03:46:57Z"
-        },
-        {
-          "bookmaker": "LowVig.ag",
-          "team": "New York Giants",
-          "spread": 3,
-          "price": -114,
-          "updatedAt": "2027-01-01T03:46:57Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "Dallas Cowboys",
-          "spread": -2.5,
-          "price": -121,
-          "updatedAt": "2027-01-01T03:46:56Z"
-        },
-        {
-          "bookmaker": "BetRivers",
-          "team": "New York Giants",
-          "spread": 2.5,
-          "price": -103,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Dallas Cowboys",
           "spread": -3,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "price": 100,
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New York Giants",
           "spread": 3,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "price": -120,
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Dallas Cowboys",
           "spread": -3,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -102,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New York Giants",
           "spread": 3,
-          "price": -112,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -118,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Dallas Cowboys",
           "spread": -3,
-          "price": -103,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "price": 100,
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New York Giants",
           "spread": 3,
-          "price": -117,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "price": -120,
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -2383,6 +2407,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": -3
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": -3
         }
       ],
       "split": {
@@ -2390,10 +2418,10 @@
         "team": "Dallas Cowboys",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:44.226Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 42.36,
-        "moneyPct": 42.21,
+        "capturedAt": "2027-01-01T18:05:45.722Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 42.01,
+        "moneyPct": 40.54,
         "market": "spreads",
         "sourceEventId": "sr:match:71516214"
       }
@@ -2404,133 +2432,133 @@
       "awayTeam": "Los Angeles Rams",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Los Angeles Rams",
           "spread": -3.5,
           "price": -117,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Tampa Bay Buccaneers",
           "spread": 3.5,
           "price": -103,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Los Angeles Rams",
           "spread": -3.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Tampa Bay Buccaneers",
           "spread": 3.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Los Angeles Rams",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Tampa Bay Buccaneers",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Los Angeles Rams",
           "spread": -4.5,
           "price": 102,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": 4.5,
           "price": -122,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Los Angeles Rams",
           "spread": -4.5,
           "price": 107,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": 4.5,
           "price": -118,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Los Angeles Rams",
           "spread": -4,
           "price": -109,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Tampa Bay Buccaneers",
           "spread": 4,
           "price": -112,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Los Angeles Rams",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Tampa Bay Buccaneers",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
+          "team": "Los Angeles Rams",
+          "spread": -4,
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:43Z"
+        },
+        {
+          "bookmaker": "BetMGM",
+          "team": "Tampa Bay Buccaneers",
+          "spread": 4,
+          "price": -108,
+          "updatedAt": "2027-01-01T18:50:43Z"
+        },
+        {
+          "bookmaker": "Bovada",
           "team": "Los Angeles Rams",
           "spread": -4,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
-        },
-        {
-          "bookmaker": "BetMGM",
-          "team": "Tampa Bay Buccaneers",
-          "spread": 4,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
-        },
-        {
-          "bookmaker": "Bovada",
-          "team": "Los Angeles Rams",
-          "spread": -4,
-          "price": -105,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Tampa Bay Buccaneers",
           "spread": 4,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "price": -112,
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -2725,6 +2753,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 4
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 4
         }
       ],
       "split": {
@@ -2732,10 +2764,10 @@
         "team": "Tampa Bay Buccaneers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:46.308Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 45.1,
-        "moneyPct": 35.58,
+        "capturedAt": "2027-01-01T18:05:47.523Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 45.17,
+        "moneyPct": 35.33,
         "market": "spreads",
         "sourceEventId": "sr:match:71516236"
       }
@@ -2746,133 +2778,133 @@
       "awayTeam": "Minnesota Vikings",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Minnesota Vikings",
           "spread": -3.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New York Jets",
           "spread": 3.5,
           "price": -104,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Minnesota Vikings",
           "spread": -4.5,
           "price": 100,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New York Jets",
           "spread": 4.5,
           "price": -120,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Minnesota Vikings",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New York Jets",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Minnesota Vikings",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New York Jets",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Minnesota Vikings",
           "spread": -4,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New York Jets",
           "spread": 4,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Minnesota Vikings",
-          "spread": -4,
-          "price": -107,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "spread": -3.5,
+          "price": -109,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New York Jets",
-          "spread": 4,
-          "price": -114,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "spread": 3.5,
+          "price": -112,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Minnesota Vikings",
           "spread": -4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New York Jets",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Minnesota Vikings",
           "spread": -4,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New York Jets",
           "spread": 4,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Minnesota Vikings",
           "spread": -4,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "price": -108,
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New York Jets",
           "spread": 4,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "price": -112,
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -3063,6 +3095,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 4
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 4
         }
       ],
       "split": {
@@ -3070,10 +3106,10 @@
         "team": "New York Jets",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T02:05:45.793Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 54.68,
-        "moneyPct": 50.99,
+        "capturedAt": "2027-01-01T18:05:46.264Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 54.54,
+        "moneyPct": 49.94,
         "market": "spreads",
         "sourceEventId": "sr:match:71516218"
       }
@@ -3084,133 +3120,133 @@
       "awayTeam": "Pittsburgh Steelers",
       "kickoff": "2027-01-03T18:01:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -118,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Tennessee Titans",
           "spread": 2.5,
           "price": -102,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Pittsburgh Steelers",
           "spread": -2,
           "price": -120,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Tennessee Titans",
           "spread": 2,
           "price": 100,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Tennessee Titans",
           "spread": 2.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Tennessee Titans",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Tennessee Titans",
           "spread": 2.5,
           "price": 100,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Pittsburgh Steelers",
-          "spread": -3,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "spread": -2.5,
+          "price": -117,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Tennessee Titans",
-          "spread": 3,
-          "price": -114,
-          "updatedAt": "2027-01-01T03:46:56Z"
+          "spread": 2.5,
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Tennessee Titans",
           "spread": 2.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
-          "price": -112,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Tennessee Titans",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Pittsburgh Steelers",
           "spread": -2.5,
           "price": -117,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Tennessee Titans",
           "spread": 2.5,
           "price": -103,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -3405,6 +3441,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 2.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 2.5
         }
       ],
       "split": {
@@ -3412,10 +3452,10 @@
         "team": "Tennessee Titans",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T02:05:44.924Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 52.55,
-        "moneyPct": 48.06,
+        "capturedAt": "2027-01-01T18:05:46.325Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 53.31,
+        "moneyPct": 46.99,
         "market": "spreads",
         "sourceEventId": "sr:match:71516220"
       }
@@ -3426,133 +3466,133 @@
       "awayTeam": "Las Vegas Raiders",
       "kickoff": "2027-01-03T21:06:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Las Vegas Raiders",
           "spread": -4.5,
           "price": -114,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Las Vegas Raiders",
           "spread": -4.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Arizona Cardinals",
           "spread": 5.5,
           "price": -120,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Las Vegas Raiders",
           "spread": -5.5,
           "price": 100,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Arizona Cardinals",
           "spread": 5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Las Vegas Raiders",
           "spread": -5,
           "price": 101,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Arizona Cardinals",
           "spread": 5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Las Vegas Raiders",
           "spread": -5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Arizona Cardinals",
           "spread": 5,
-          "price": -114,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Las Vegas Raiders",
           "spread": -5,
-          "price": -115,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "price": -110,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Arizona Cardinals",
-          "spread": 5,
+          "spread": 4.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Las Vegas Raiders",
-          "spread": -5,
+          "spread": -4.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Arizona Cardinals",
           "spread": 4.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Las Vegas Raiders",
           "spread": -4.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Arizona Cardinals",
           "spread": 5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Las Vegas Raiders",
           "spread": -5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -3747,6 +3787,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 5
         }
       ],
       "split": {
@@ -3754,10 +3798,10 @@
         "team": "Arizona Cardinals",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T02:05:44.327Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 22.46,
-        "moneyPct": 21.2,
+        "capturedAt": "2027-01-01T18:05:44.272Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 22.9,
+        "moneyPct": 23.37,
         "market": "spreads",
         "sourceEventId": "sr:match:71516222"
       }
@@ -3768,133 +3812,133 @@
       "awayTeam": "Detroit Lions",
       "kickoff": "2027-01-03T21:26:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Chicago Bears",
           "spread": -6,
-          "price": -108,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "price": -106,
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Detroit Lions",
           "spread": 6,
-          "price": -111,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "price": -114,
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -116,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": -104,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Chicago Bears",
           "spread": -5.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Detroit Lions",
           "spread": 5.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": 100,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -113,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Chicago Bears",
           "spread": -5.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Detroit Lions",
           "spread": 5.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -4089,6 +4133,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": -5.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": -5.5
         }
       ],
       "split": {
@@ -4096,10 +4144,10 @@
         "team": "Chicago Bears",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:44.340Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 17.58,
-        "moneyPct": 23.34,
+        "capturedAt": "2027-01-01T18:05:44.904Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 17.12,
+        "moneyPct": 22.04,
         "market": "spreads",
         "sourceEventId": "sr:match:71516224"
       }
@@ -4110,133 +4158,133 @@
       "awayTeam": "Philadelphia Eagles",
       "kickoff": "2027-01-03T21:26:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Philadelphia Eagles",
           "spread": 15.5,
           "price": -107,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "San Francisco 49ers",
           "spread": -15.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Philadelphia Eagles",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "San Francisco 49ers",
           "spread": -16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Philadelphia Eagles",
           "spread": 16.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -115,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "San Francisco 49ers",
           "spread": -16.5,
-          "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Philadelphia Eagles",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "San Francisco 49ers",
           "spread": -16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Philadelphia Eagles",
           "spread": 16,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "San Francisco 49ers",
           "spread": -16,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Philadelphia Eagles",
-          "spread": 16,
-          "price": -109,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "spread": 16.5,
+          "price": -108,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "San Francisco 49ers",
-          "spread": -16,
-          "price": -113,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "spread": -16.5,
+          "price": -114,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Philadelphia Eagles",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "San Francisco 49ers",
           "spread": -16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Philadelphia Eagles",
           "spread": 16,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "San Francisco 49ers",
           "spread": -16,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Philadelphia Eagles",
           "spread": 15.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "San Francisco 49ers",
           "spread": -15.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -4431,6 +4479,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": -16
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": -16
         }
       ],
       "split": {
@@ -4438,10 +4490,10 @@
         "team": "San Francisco 49ers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:45.458Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 67.15,
-        "moneyPct": 61.16,
+        "capturedAt": "2027-01-01T18:05:47.494Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 68.7,
+        "moneyPct": 63.55,
         "market": "spreads",
         "sourceEventId": "sr:match:71516226"
       }
@@ -4452,133 +4504,133 @@
       "awayTeam": "Denver Broncos",
       "kickoff": "2027-01-04T01:21:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -117,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "New England Patriots",
           "spread": 2.5,
           "price": -102,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "New England Patriots",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Denver Broncos",
           "spread": -2,
           "price": -120,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "New England Patriots",
           "spread": 2,
           "price": 100,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "New England Patriots",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "New England Patriots",
           "spread": 2.5,
           "price": 100,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Denver Broncos",
-          "spread": -3,
-          "price": -104,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "spread": -2.5,
+          "price": -117,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "New England Patriots",
-          "spread": 3,
-          "price": -117,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "spread": 2.5,
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "New England Patriots",
           "spread": 2.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "New England Patriots",
           "spread": 2.5,
-          "price": -102,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "price": -105,
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Denver Broncos",
           "spread": -2.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "New England Patriots",
           "spread": 2.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -4773,6 +4825,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": 2.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": 2.5
         }
       ],
       "split": {
@@ -4780,10 +4836,10 @@
         "team": "New England Patriots",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:45.234Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 24.99,
-        "moneyPct": 32.11,
+        "capturedAt": "2027-01-01T18:05:44.267Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 24.94,
+        "moneyPct": 30.72,
         "market": "spreads",
         "sourceEventId": "sr:match:71516234"
       }
@@ -4794,133 +4850,133 @@
       "awayTeam": "Houston Texans",
       "kickoff": "2027-01-05T01:16:00Z",
       "mode": "live",
-      "capturedAt": "2027-01-01T03:47:31.281Z",
+      "capturedAt": "2027-01-01T18:51:09.423Z",
       "quotes": [
         {
           "bookmaker": "DraftKings",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -107,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "DraftKings",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:47:01Z"
+          "updatedAt": "2027-01-01T18:50:06Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "FanDuel",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:12Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -105,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetUS",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -115,
-          "updatedAt": "2027-01-01T03:46:55Z"
+          "updatedAt": "2027-01-01T18:50:36Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -109,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "BetOnline.ag",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -111,
-          "updatedAt": "2027-01-01T03:47:02Z"
+          "updatedAt": "2027-01-01T18:50:56Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -104,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "LowVig.ag",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -106,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:59Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Green Bay Packers",
           "spread": -4,
           "price": -112,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "BetRivers",
           "team": "Houston Texans",
           "spread": 4,
           "price": -118,
-          "updatedAt": "2027-01-01T03:46:57Z"
+          "updatedAt": "2027-01-01T18:50:21Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "MyBookie.ag",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:47:09Z"
+          "updatedAt": "2027-01-01T18:50:09Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "BetMGM",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -110,
-          "updatedAt": "2027-01-01T03:46:45Z"
+          "updatedAt": "2027-01-01T18:50:43Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Green Bay Packers",
           "spread": -3.5,
           "price": -108,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         },
         {
           "bookmaker": "Bovada",
           "team": "Houston Texans",
           "spread": 3.5,
           "price": -112,
-          "updatedAt": "2027-01-01T03:45:27Z"
+          "updatedAt": "2027-01-01T18:49:12Z"
         }
       ],
       "firstQuotes": [
@@ -5107,6 +5163,10 @@
         {
           "capturedAt": "2027-01-01T03:47:31.281Z",
           "homeSpread": -3.5
+        },
+        {
+          "capturedAt": "2027-01-01T18:51:09.423Z",
+          "homeSpread": -3.5
         }
       ],
       "split": {
@@ -5114,10 +5174,10 @@
         "team": "Green Bay Packers",
         "bookmaker": "Sports Betting Dime aggregate",
         "source": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-        "capturedAt": "2027-01-01T03:05:45.404Z",
-        "observedAt": "2027-01-01T03:47:31.281Z",
-        "ticketsPct": 71.81,
-        "moneyPct": 66.04,
+        "capturedAt": "2027-01-01T18:05:47.258Z",
+        "observedAt": "2027-01-01T18:51:09.423Z",
+        "ticketsPct": 71.02,
+        "moneyPct": 66.25,
         "market": "spreads",
         "sourceEventId": "sr:match:71516228"
       }
@@ -5141,7 +5201,7 @@
     "matched": 15,
     "unmatched": 0,
     "invalid": 0,
-    "observedAt": "2027-01-01T03:47:31.281Z"
+    "observedAt": "2027-01-01T18:51:09.423Z"
   },
   "notice": "Odds collected from The Odds API. Sharp action is inferred, not identified. Public splits are optional and specific to their source; SBD figures are aggregate percentages. Model probabilities are experimental."
 }
